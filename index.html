@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Will Chen — music technologist, audio software developer, researcher, and audio engineer." name="description"/>
+<title>Will Chen — Music Technology &amp; Audio Engineering</title>
+<link href="style.css" rel="stylesheet"/>
+<script defer="" src="script.js"></script>
+<link href="vinyl-80.css" rel="stylesheet"/><script defer="" src="vinyl-80.js"></script></head>
+<body data-side="a" data-view="home">
+<header class="topbar"><a class="brand" data-action="home" href="#home">WILL CHEN</a><nav aria-label="Record navigation"><button aria-label="Return to cover, home" class="nav-side nav-cover" data-action="home" type="button"><span aria-hidden="true" class="nav-cover-icon">▣</span><span class="nav-text">COVER<small>HOME</small></span></button><button aria-label="Explore Side A, research and creative coding" class="nav-side active" data-side="a" type="button"><span aria-hidden="true" class="nav-disc nav-disc-a">A</span><span class="nav-text">SIDE A<small>RESEARCH / CODE</small></span></button><button aria-label="Explore Side B, production and engineering" class="nav-side" data-side="b" type="button"><span aria-hidden="true" class="nav-disc nav-disc-b">B</span><span class="nav-text">SIDE B<small>PRODUCTION / SOUND</small></span></button><a href="#contact">CONTACT ↗</a></nav></header>
+<main>
+<section aria-label="Will Chen album portfolio" class="record-hero" id="home">
+<div class="album-stage" data-phase="sleeve" id="album-stage">
+<div class="sleeve" id="album-sleeve"><div class="sleeve-inner"><div class="sleeve-top"><span>WILL CHEN</span><span>33⅓ RPM / STEREO</span></div><div class="sleeve-body"><div class="portrait"><img alt="Portrait of Will Chen" onerror="this.hidden=true" src="assets/personal-photo.jpg"/><span class="portrait-placeholder">YOUR PHOTO<br/><small>assets/personal-photo.jpg</small></span></div><div class="sleeve-copy"><span class="eyebrow">MUSICIAN · DEVELOPER · ENGINEER</span><h1>Will<br/>Chen<span class="period">.</span></h1><p class="lead">From playing violin to building musical tools.</p><p>My work moves between performing, recording, mixing, sound design, and programming. I explore how technology can create new ways to make and experience sound.</p><p>I graduated from Berklee College of Music with a double major in Music Production &amp; Engineering and Electronic Production &amp; Design.</p></div></div><div class="sleeve-footer"><span>SIDE A / RESEARCH &amp; CREATIVE CODING</span><span>SIDE B / PRODUCTION &amp; ENGINEERING</span></div></div></div>
+<div class="album-disc disc-a" id="disc-a"><button aria-label="Reveal Side A and Side B" class="disc-hit" id="reveal-disc" type="button"><span class="disc-label label-a"><span>WILL CHEN / LP 001</span><strong>A</strong><span>RESEARCH &amp; CODE</span></span></button></div>
+<div class="album-disc disc-b" id="disc-b"><button aria-label="Explore Side B" class="disc-hit" id="choose-b" type="button"><span class="disc-label label-b"><span>WILL CHEN / LP 001</span><strong>B</strong><span>PRODUCTION &amp; SOUND</span></span></button></div>
+<div class="disc-overlay overlay-a"><span class="overlay-kicker">SIDE A / DIGITAL EDITION</span><h2>Make the<br/>Sound.</h2><p>Research &amp; Creative Coding</p><span class="disc-mini">01 — Vision-to-Music<br/>02 — Creative Coding</span></div>
+<div class="disc-overlay overlay-b"><span class="overlay-kicker">SIDE B / ANALOG EDITION</span><h2>Shape the<br/>Sound.</h2><p>Production &amp; Engineering</p><span class="disc-mini">01 — Selected Releases<br/>02 — Selected Projects</span></div>
+<button class="reveal-tip" id="reveal-tip" type="button">PULL ↑</button>
+<button class="return-sleeve" hidden="" id="return-sleeve" type="button">← RETURN TO SLEEVE</button>
+</div>
+<div aria-label="Choose a record side" class="side-select" id="side-select"><button data-open-side="a" type="button">EXPLORE SIDE A ↗</button><button data-open-side="b" type="button">EXPLORE SIDE B ↗</button></div>
+<div class="side-detail" hidden="" id="side-detail"><button id="detail-back" type="button">← BACK</button><button id="detail-discover" type="button">DISCOVER SIDE B →</button><div aria-hidden="true" class="turntable-base"></div><div aria-hidden="true" class="detail-disc"><div class="rotating-vinyl"><span class="detail-label" id="detail-label">A</span></div></div><div aria-hidden="true" class="tonearm"></div><div class="detail-content"><span class="detail-eyebrow" id="detail-eyebrow">SIDE A / THE FUTURE OF SOUND</span><h2 id="detail-title">Make the Sound.</h2><p id="detail-subtitle">Research &amp; Creative Coding</p><div class="detail-options" id="detail-options"></div></div></div>
+</section>
+<section class="section wrap ab-side-a" data-record-side="a" id="research"><div class="ab-side-stamp">TRACK 01 / RESEARCH</div><div class="section-heading"><h2>International Csound Conference 2026</h2></div><article class="featured"><div class="featured-art vision-eye-art"><svg aria-label="Minimal blue eye containing gently tilted musical staff lines and notes" role="img" viewbox="0 0 520 330" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<clippath id="vision-eye-clip"><path d="M83 165 Q260 22 437 165 Q260 308 83 165 Z"></path></clippath>
+</defs>
+<!-- Simple eye silhouette; same muted blue, flat vector treatment as the other projects. -->
+<path d="M83 165 Q260 22 437 165 Q260 308 83 165 Z" fill="#edf3fa" stroke="#748bb2" stroke-linejoin="round" stroke-width="7"></path>
+<circle cx="260" cy="165" fill="#dce7f4" opacity=".82" r="67"></circle>
+<!-- Five subtly tilted, gently curved musical staff lines, contained inside the eye. -->
+<g clip-path="url(#vision-eye-clip)" fill="none" stroke="#a8bfdb" stroke-linecap="round" stroke-width="3.3" transform="rotate(-13 260 165)">
+<path d="M126 126 Q260 112 394 126"></path>
+<path d="M126 146 Q260 132 394 146"></path>
+<path d="M126 166 Q260 152 394 166"></path>
+<path d="M126 186 Q260 172 394 186"></path>
+<path d="M126 206 Q260 192 394 206"></path>
+</g>
+<!-- A few simple music notes on the staff, not floating outside the eye. -->
+<g clip-path="url(#vision-eye-clip)" fill="#748bb2" stroke="#748bb2" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5" transform="rotate(-13 260 165)">
+<ellipse cx="193" cy="184" rx="10" ry="7" stroke="none" transform="rotate(-20 193 184)"></ellipse>
+<path d="M203 181 V132" fill="none"></path>
+<ellipse cx="260" cy="163" rx="10" ry="7" stroke="none" transform="rotate(-20 260 163)"></ellipse>
+<path d="M270 160 V108 L308 102 V150" fill="none"></path>
+<ellipse cx="298" cy="153" rx="10" ry="7" stroke="none" transform="rotate(-20 298 153)"></ellipse>
+<path d="M270 111 L308 105" fill="none"></path>
+</g>
+<!-- Keep the eyelids visibly above the iris, staff and notes. -->
+<path d="M83 165 Q260 22 437 165 Q260 308 83 165 Z" fill="none" stroke="#748bb2" stroke-linejoin="round" stroke-width="7"></path>
+</svg></div><div class="featured-copy"><h3>Vision-to-Music</h3><p>A real-time vision-to-music system developed using Python, OpenCV, OSC, and Csound, combining color-based contour detection and multi-object tracking to map visual position, relative size, and dominant color to spatialization, synthesis, rhythm, and harmony through five continuous synthesis voices and eight musical modes.</p><div class="tags"><span>Python</span><span>OpenCV</span><span>OSC</span><span>Csound</span></div><div class="links"><a href="https://csound.com/icsc2026/papers/icsc2026-paper-14.pdf" rel="noopener" target="_blank">Conference Paper ↗</a><a href="https://github.com/WillChen5258/Vision-to-Music" rel="noopener" target="_blank">GitHub Repository ↗</a><a href="https://youtu.be/t_M_pp2IHrU" rel="noopener" target="_blank">YouTube Demo ↗</a></div></div></article></section>
+<section class="section wrap ab-side-a" data-record-side="a" id="projects"><div class="ab-side-stamp">TRACK 02 / TECHNICAL PROJECTS</div><div class="section-heading"><h2>Creative Coding</h2></div><div class="project-grid">
+<article class="project"><div class="project-art basalt"><span class="art-index">MACHINE LEARNING</span><div class="xy"><span class="xy-dot"></span><span class="xy-label">X / Y</span></div></div><div class="project-body"><div class="project-title"><h3>BASALT</h3></div><p>A bass synthesizer developed using SuperCollider and FluCoMa's multilayer perceptron to map 2D XY inputs to ten synthesis parameters for intuitive sound design.</p><div class="tags"><span>SuperCollider</span><span>FluCoMa</span></div><div class="links"><a href="https://github.com/WillChen5258/BASALT" rel="noopener" target="_blank">GitHub Repository ↗</a><a href="https://youtu.be/a89kRrTFMCg" rel="noopener" target="_blank">YouTube Demo ↗</a></div></div></article>
+<article class="project"><div class="project-art cyber"><span class="art-index">AUDIO PLUGINS</span><div class="knobs"><i></i><i></i><i></i></div></div><div class="project-body"><div class="project-title"><h3>Cyber Suite</h3></div><p>An audio plugin bundle developed using Csound and Cabbage, consisting of two synthesizers, two effects, and one sampler, available in AU/VST/VST3 formats.</p><div class="tags"><span>Csound</span><span>Cabbage</span></div><div class="links"><a href="https://github.com/WillChen5258/CyberSuite" rel="noopener" target="_blank">GitHub Repository ↗</a><a href="https://youtu.be/d2oIDwlVfTw" rel="noopener" target="_blank">YouTube Demo ↗</a></div></div></article>
+<article class="project"><div class="project-art grains"><span class="art-index">GRANULAR SYNTHESIS</span><svg aria-label="Soft grain cloud surrounding a continuous dotted audio waveform with two pronounced bursts connected by quieter oscillations" class="project-illustration" role="img" viewbox="0 0 520 250" xmlns="http://www.w3.org/2000/svg">
+<!-- Soft background grain cloud with a gently defined, continuous dotted waveform. -->
+<circle cx="200.89" cy="111.95" fill="#789bbd" opacity="0.16" r="2.58"></circle>
+<circle cx="216.20" cy="171.92" fill="#789bbd" opacity="0.16" r="2.11"></circle>
+<circle cx="98.31" cy="127.43" fill="#789bbd" opacity="0.12" r="2.59"></circle>
+<circle cx="414.45" cy="103.05" fill="#789bbd" opacity="0.10" r="1.81"></circle>
+<circle cx="101.63" cy="121.81" fill="#789bbd" opacity="0.12" r="2.35"></circle>
+<circle cx="77.60" cy="106.50" fill="#789bbd" opacity="0.20" r="2.58"></circle>
+<circle cx="448.85" cy="121.25" fill="#789bbd" opacity="0.20" r="1.89"></circle>
+<circle cx="320.37" cy="94.36" fill="#789bbd" opacity="0.21" r="2.20"></circle>
+<circle cx="482.80" cy="151.63" fill="#789bbd" opacity="0.18" r="2.61"></circle>
+<circle cx="310.01" cy="52.81" fill="#789bbd" opacity="0.22" r="2.23"></circle>
+<circle cx="91.54" cy="149.26" fill="#789bbd" opacity="0.14" r="2.46"></circle>
+<circle cx="60.97" cy="141.37" fill="#789bbd" opacity="0.17" r="2.79"></circle>
+<circle cx="459.98" cy="65.32" fill="#789bbd" opacity="0.17" r="1.97"></circle>
+<circle cx="462.17" cy="99.99" fill="#789bbd" opacity="0.10" r="2.09"></circle>
+<circle cx="202.77" cy="132.51" fill="#789bbd" opacity="0.10" r="1.94"></circle>
+<circle cx="489.35" cy="82.57" fill="#789bbd" opacity="0.18" r="2.22"></circle>
+<circle cx="431.56" cy="92.51" fill="#789bbd" opacity="0.12" r="2.47"></circle>
+<circle cx="341.52" cy="155.04" fill="#789bbd" opacity="0.21" r="2.34"></circle>
+<circle cx="314.53" cy="168.03" fill="#789bbd" opacity="0.21" r="2.67"></circle>
+<circle cx="394.07" cy="155.25" fill="#789bbd" opacity="0.10" r="3.04"></circle>
+<circle cx="295.44" cy="86.60" fill="#789bbd" opacity="0.16" r="2.08"></circle>
+<circle cx="442.43" cy="157.14" fill="#789bbd" opacity="0.11" r="2.17"></circle>
+<circle cx="282.59" cy="108.20" fill="#789bbd" opacity="0.17" r="2.45"></circle>
+<circle cx="299.59" cy="155.11" fill="#789bbd" opacity="0.16" r="2.51"></circle>
+<circle cx="168.38" cy="141.37" fill="#789bbd" opacity="0.12" r="2.70"></circle>
+<circle cx="293.78" cy="148.65" fill="#789bbd" opacity="0.15" r="3.08"></circle>
+<circle cx="233.12" cy="106.43" fill="#789bbd" opacity="0.19" r="2.04"></circle>
+<circle cx="494.00" cy="89.52" fill="#789bbd" opacity="0.18" r="3.06"></circle>
+<circle cx="446.97" cy="106.02" fill="#789bbd" opacity="0.18" r="1.93"></circle>
+<circle cx="328.73" cy="122.68" fill="#789bbd" opacity="0.11" r="3.04"></circle>
+<circle cx="155.17" cy="150.12" fill="#789bbd" opacity="0.20" r="2.94"></circle>
+<circle cx="387.36" cy="112.45" fill="#789bbd" opacity="0.15" r="2.21"></circle>
+<circle cx="433.77" cy="115.20" fill="#789bbd" opacity="0.21" r="2.02"></circle>
+<circle cx="441.61" cy="159.05" fill="#789bbd" opacity="0.17" r="3.04"></circle>
+<circle cx="394.24" cy="133.42" fill="#789bbd" opacity="0.13" r="3.00"></circle>
+<circle cx="456.71" cy="91.13" fill="#789bbd" opacity="0.11" r="2.94"></circle>
+<circle cx="358.23" cy="170.70" fill="#789bbd" opacity="0.16" r="2.86"></circle>
+<circle cx="159.13" cy="146.83" fill="#789bbd" opacity="0.17" r="2.29"></circle>
+<circle cx="368.52" cy="76.01" fill="#789bbd" opacity="0.14" r="2.55"></circle>
+<circle cx="297.76" cy="90.52" fill="#789bbd" opacity="0.16" r="2.66"></circle>
+<circle cx="84.14" cy="68.82" fill="#789bbd" opacity="0.22" r="2.42"></circle>
+<circle cx="271.21" cy="118.69" fill="#789bbd" opacity="0.18" r="2.87"></circle>
+<circle cx="120.92" cy="129.45" fill="#789bbd" opacity="0.11" r="2.74"></circle>
+<circle cx="434.54" cy="60.29" fill="#789bbd" opacity="0.11" r="2.88"></circle>
+<circle cx="277.54" cy="78.27" fill="#789bbd" opacity="0.18" r="2.62"></circle>
+<circle cx="148.43" cy="126.59" fill="#789bbd" opacity="0.15" r="2.86"></circle>
+<circle cx="57.48" cy="135.66" fill="#789bbd" opacity="0.20" r="2.20"></circle>
+<circle cx="267.55" cy="38.85" fill="#789bbd" opacity="0.15" r="3.09"></circle>
+<circle cx="227.93" cy="106.47" fill="#789bbd" opacity="0.14" r="2.19"></circle>
+<circle cx="106.29" cy="177.81" fill="#789bbd" opacity="0.11" r="2.26"></circle>
+<circle cx="120.26" cy="90.54" fill="#789bbd" opacity="0.13" r="2.90"></circle>
+<circle cx="150.10" cy="71.18" fill="#789bbd" opacity="0.20" r="1.81"></circle>
+<circle cx="354.06" cy="137.58" fill="#789bbd" opacity="0.14" r="2.31"></circle>
+<circle cx="332.10" cy="116.52" fill="#789bbd" opacity="0.16" r="2.52"></circle>
+<circle cx="50.12" cy="66.43" fill="#789bbd" opacity="0.14" r="2.99"></circle>
+<circle cx="104.14" cy="101.76" fill="#789bbd" opacity="0.11" r="3.09"></circle>
+<circle cx="125.20" cy="204.59" fill="#789bbd" opacity="0.12" r="3.01"></circle>
+<circle cx="50.66" cy="154.70" fill="#789bbd" opacity="0.20" r="1.93"></circle>
+<circle cx="361.28" cy="149.64" fill="#789bbd" opacity="0.17" r="2.78"></circle>
+<circle cx="23.74" cy="117.27" fill="#789bbd" opacity="0.16" r="1.95"></circle>
+<circle cx="67.83" cy="79.06" fill="#789bbd" opacity="0.16" r="1.71"></circle>
+<circle cx="425.85" cy="205.37" fill="#789bbd" opacity="0.21" r="2.43"></circle>
+<circle cx="421.72" cy="62.81" fill="#789bbd" opacity="0.16" r="2.67"></circle>
+<circle cx="69.05" cy="149.61" fill="#789bbd" opacity="0.20" r="2.58"></circle>
+<circle cx="157.35" cy="133.47" fill="#789bbd" opacity="0.11" r="1.80"></circle>
+<circle cx="91.15" cy="143.97" fill="#789bbd" opacity="0.16" r="1.97"></circle>
+<circle cx="234.89" cy="68.54" fill="#789bbd" opacity="0.11" r="2.37"></circle>
+<circle cx="241.52" cy="185.12" fill="#789bbd" opacity="0.10" r="2.37"></circle>
+<circle cx="427.68" cy="188.95" fill="#789bbd" opacity="0.17" r="3.06"></circle>
+<circle cx="298.02" cy="92.68" fill="#789bbd" opacity="0.20" r="2.70"></circle>
+<circle cx="244.83" cy="113.99" fill="#789bbd" opacity="0.12" r="2.22"></circle>
+<circle cx="326.17" cy="135.63" fill="#789bbd" opacity="0.22" r="3.01"></circle>
+<circle cx="214.02" cy="156.33" fill="#789bbd" opacity="0.10" r="1.89"></circle>
+<circle cx="287.58" cy="138.63" fill="#789bbd" opacity="0.18" r="2.95"></circle>
+<circle cx="194.72" cy="110.39" fill="#789bbd" opacity="0.21" r="1.76"></circle>
+<circle cx="490.14" cy="103.66" fill="#789bbd" opacity="0.13" r="2.07"></circle>
+<circle cx="444.68" cy="116.42" fill="#789bbd" opacity="0.13" r="2.92"></circle>
+<circle cx="474.47" cy="82.29" fill="#789bbd" opacity="0.22" r="2.25"></circle>
+<circle cx="222.13" cy="189.19" fill="#789bbd" opacity="0.13" r="2.52"></circle>
+<circle cx="133.72" cy="80.59" fill="#789bbd" opacity="0.21" r="2.30"></circle>
+<circle cx="304.95" cy="153.99" fill="#789bbd" opacity="0.10" r="2.02"></circle>
+<circle cx="222.37" cy="154.16" fill="#789bbd" opacity="0.12" r="1.73"></circle>
+<circle cx="27.51" cy="184.40" fill="#789bbd" opacity="0.21" r="2.34"></circle>
+<circle cx="417.81" cy="149.11" fill="#789bbd" opacity="0.17" r="1.92"></circle>
+<circle cx="324.97" cy="157.56" fill="#789bbd" opacity="0.21" r="2.49"></circle>
+<circle cx="231.68" cy="96.88" fill="#789bbd" opacity="0.15" r="2.97"></circle>
+<circle cx="343.98" cy="127.24" fill="#789bbd" opacity="0.14" r="2.96"></circle>
+<circle cx="23.15" cy="144.90" fill="#789bbd" opacity="0.16" r="2.68"></circle>
+<circle cx="376.97" cy="66.38" fill="#789bbd" opacity="0.18" r="1.73"></circle>
+<circle cx="368.98" cy="84.71" fill="#789bbd" opacity="0.17" r="2.72"></circle>
+<circle cx="386.18" cy="123.05" fill="#789bbd" opacity="0.12" r="2.45"></circle>
+<circle cx="99.55" cy="121.65" fill="#789bbd" opacity="0.21" r="2.74"></circle>
+<circle cx="106.43" cy="158.27" fill="#789bbd" opacity="0.21" r="2.07"></circle>
+<circle cx="261.68" cy="114.60" fill="#789bbd" opacity="0.17" r="3.02"></circle>
+<circle cx="236.79" cy="215.00" fill="#789bbd" opacity="0.11" r="2.58"></circle>
+<circle cx="35.17" cy="144.41" fill="#789bbd" opacity="0.17" r="2.23"></circle>
+<circle cx="291.89" cy="129.72" fill="#789bbd" opacity="0.25" r="2.78"></circle>
+<circle cx="286.09" cy="122.22" fill="#789bbd" opacity="0.14" r="2.41"></circle>
+<circle cx="401.42" cy="90.81" fill="#789bbd" opacity="0.17" r="2.16"></circle>
+<circle cx="393.26" cy="61.19" fill="#789bbd" opacity="0.14" r="2.14"></circle>
+<circle cx="265.50" cy="70.89" fill="#789bbd" opacity="0.18" r="2.61"></circle>
+<circle cx="65.81" cy="161.84" fill="#789bbd" opacity="0.24" r="2.87"></circle>
+<circle cx="412.77" cy="88.39" fill="#789bbd" opacity="0.10" r="2.09"></circle>
+<circle cx="154.64" cy="79.10" fill="#789bbd" opacity="0.25" r="2.01"></circle>
+<circle cx="148.26" cy="113.39" fill="#789bbd" opacity="0.24" r="2.92"></circle>
+<circle cx="34.89" cy="76.16" fill="#789bbd" opacity="0.25" r="2.56"></circle>
+<circle cx="129.84" cy="102.21" fill="#789bbd" opacity="0.22" r="2.17"></circle>
+<circle cx="53.48" cy="118.20" fill="#789bbd" opacity="0.19" r="2.00"></circle>
+<circle cx="319.15" cy="72.50" fill="#789bbd" opacity="0.10" r="2.02"></circle>
+<circle cx="163.18" cy="95.33" fill="#789bbd" opacity="0.11" r="2.66"></circle>
+<circle cx="87.94" cy="84.91" fill="#789bbd" opacity="0.22" r="2.34"></circle>
+<circle cx="281.69" cy="125.85" fill="#789bbd" opacity="0.18" r="2.22"></circle>
+<circle cx="326.99" cy="127.10" fill="#789bbd" opacity="0.12" r="2.77"></circle>
+<circle cx="479.17" cy="83.79" fill="#789bbd" opacity="0.14" r="2.36"></circle>
+<circle cx="66.37" cy="117.08" fill="#789bbd" opacity="0.16" r="1.94"></circle>
+<circle cx="361.16" cy="190.47" fill="#789bbd" opacity="0.21" r="2.22"></circle>
+<circle cx="471.26" cy="115.13" fill="#789bbd" opacity="0.12" r="3.03"></circle>
+<circle cx="413.49" cy="130.29" fill="#789bbd" opacity="0.21" r="2.69"></circle>
+<circle cx="309.57" cy="65.35" fill="#789bbd" opacity="0.12" r="2.20"></circle>
+<circle cx="325.37" cy="160.43" fill="#789bbd" opacity="0.12" r="2.60"></circle>
+<circle cx="273.10" cy="191.74" fill="#789bbd" opacity="0.24" r="3.10"></circle>
+<circle cx="43.26" cy="186.13" fill="#789bbd" opacity="0.19" r="1.96"></circle>
+<circle cx="339.78" cy="73.79" fill="#789bbd" opacity="0.13" r="2.65"></circle>
+<circle cx="440.30" cy="148.93" fill="#789bbd" opacity="0.13" r="2.36"></circle>
+<circle cx="265.22" cy="118.09" fill="#789bbd" opacity="0.19" r="2.76"></circle>
+<circle cx="287.95" cy="73.60" fill="#789bbd" opacity="0.15" r="2.67"></circle>
+<circle cx="480.80" cy="100.99" fill="#789bbd" opacity="0.24" r="2.42"></circle>
+<circle cx="71.07" cy="163.34" fill="#789bbd" opacity="0.23" r="2.50"></circle>
+<circle cx="472.16" cy="120.65" fill="#789bbd" opacity="0.20" r="3.00"></circle>
+<circle cx="329.04" cy="146.06" fill="#789bbd" opacity="0.20" r="2.67"></circle>
+<circle cx="329.31" cy="84.81" fill="#789bbd" opacity="0.23" r="2.82"></circle>
+<circle cx="319.37" cy="96.10" fill="#789bbd" opacity="0.25" r="2.29"></circle>
+<circle cx="108.55" cy="73.24" fill="#789bbd" opacity="0.19" r="3.01"></circle>
+<circle cx="90.34" cy="122.73" fill="#789bbd" opacity="0.18" r="1.97"></circle>
+<circle cx="175.09" cy="122.51" fill="#789bbd" opacity="0.12" r="2.48"></circle>
+<circle cx="108.07" cy="157.75" fill="#789bbd" opacity="0.17" r="2.81"></circle>
+<circle cx="222.23" cy="148.60" fill="#789bbd" opacity="0.18" r="2.47"></circle>
+<circle cx="494.54" cy="141.22" fill="#789bbd" opacity="0.10" r="2.95"></circle>
+<circle cx="29.54" cy="100.35" fill="#789bbd" opacity="0.19" r="2.55"></circle>
+<circle cx="213.81" cy="120.64" fill="#789bbd" opacity="0.18" r="2.27"></circle>
+<circle cx="95.06" cy="165.54" fill="#789bbd" opacity="0.10" r="2.17"></circle>
+<circle cx="295.83" cy="104.99" fill="#789bbd" opacity="0.12" r="2.61"></circle>
+<circle cx="207.30" cy="82.36" fill="#789bbd" opacity="0.12" r="2.16"></circle>
+<circle cx="282.86" cy="100.63" fill="#789bbd" opacity="0.20" r="2.66"></circle>
+<circle cx="298.94" cy="60.52" fill="#789bbd" opacity="0.10" r="2.99"></circle>
+<circle cx="381.63" cy="109.22" fill="#789bbd" opacity="0.19" r="2.19"></circle>
+<circle cx="325.02" cy="104.33" fill="#789bbd" opacity="0.23" r="2.06"></circle>
+<circle cx="138.60" cy="117.16" fill="#789bbd" opacity="0.24" r="2.02"></circle>
+<circle cx="377.09" cy="155.06" fill="#789bbd" opacity="0.20" r="2.38"></circle>
+<circle cx="234.19" cy="104.02" fill="#789bbd" opacity="0.25" r="2.93"></circle>
+<circle cx="167.94" cy="141.15" fill="#789bbd" opacity="0.25" r="2.13"></circle>
+<circle cx="217.38" cy="100.98" fill="#789bbd" opacity="0.21" r="2.20"></circle>
+<circle cx="75.35" cy="132.46" fill="#789bbd" opacity="0.23" r="3.10"></circle>
+<circle cx="120.20" cy="137.00" fill="#789bbd" opacity="0.14" r="2.48"></circle>
+<circle cx="71.75" cy="86.97" fill="#789bbd" opacity="0.13" r="2.38"></circle>
+<circle cx="230.72" cy="143.71" fill="#789bbd" opacity="0.15" r="2.35"></circle>
+<circle cx="178.05" cy="92.28" fill="#789bbd" opacity="0.12" r="2.84"></circle>
+<circle cx="278.24" cy="147.11" fill="#789bbd" opacity="0.16" r="2.26"></circle>
+<circle cx="403.76" cy="132.46" fill="#789bbd" opacity="0.17" r="2.60"></circle>
+<circle cx="377.17" cy="153.68" fill="#789bbd" opacity="0.12" r="3.05"></circle>
+<circle cx="390.97" cy="134.38" fill="#789bbd" opacity="0.12" r="2.12"></circle>
+<circle cx="272.38" cy="141.00" fill="#789bbd" opacity="0.21" r="2.04"></circle>
+<circle cx="179.14" cy="116.60" fill="#789bbd" opacity="0.21" r="2.61"></circle>
+<circle cx="61.14" cy="159.02" fill="#789bbd" opacity="0.14" r="2.76"></circle>
+<circle cx="363.75" cy="143.38" fill="#789bbd" opacity="0.19" r="2.37"></circle>
+<circle cx="270.53" cy="66.54" fill="#789bbd" opacity="0.18" r="2.28"></circle>
+<circle cx="43.66" cy="173.66" fill="#789bbd" opacity="0.25" r="2.45"></circle>
+<circle cx="294.74" cy="191.18" fill="#789bbd" opacity="0.26" r="2.16"></circle>
+<circle cx="352.48" cy="164.86" fill="#789bbd" opacity="0.17" r="3.02"></circle>
+<circle cx="464.04" cy="142.71" fill="#789bbd" opacity="0.17" r="2.09"></circle>
+<circle cx="387.30" cy="154.57" fill="#789bbd" opacity="0.25" r="2.88"></circle>
+<circle cx="316.15" cy="78.94" fill="#789bbd" opacity="0.15" r="2.70"></circle>
+<circle cx="130.79" cy="126.06" fill="#789bbd" opacity="0.18" r="2.04"></circle>
+<circle cx="329.32" cy="123.56" fill="#789bbd" opacity="0.15" r="2.56"></circle>
+<circle cx="331.92" cy="150.33" fill="#789bbd" opacity="0.13" r="2.63"></circle>
+<circle cx="449.12" cy="95.12" fill="#789bbd" opacity="0.11" r="2.66"></circle>
+<circle cx="405.27" cy="92.18" fill="#789bbd" opacity="0.23" r="2.49"></circle>
+<circle cx="372.24" cy="129.97" fill="#789bbd" opacity="0.12" r="2.41"></circle>
+<circle cx="48.47" cy="112.30" fill="#789bbd" opacity="0.21" r="1.90"></circle>
+<circle cx="487.51" cy="137.46" fill="#789bbd" opacity="0.14" r="2.79"></circle>
+<circle cx="378.14" cy="137.36" fill="#789bbd" opacity="0.21" r="1.99"></circle>
+<circle cx="50.09" cy="144.70" fill="#789bbd" opacity="0.17" r="2.05"></circle>
+<circle cx="138.09" cy="76.68" fill="#789bbd" opacity="0.09" r="2.98"></circle>
+<circle cx="106.63" cy="119.40" fill="#789bbd" opacity="0.16" r="2.20"></circle>
+<circle cx="346.26" cy="167.66" fill="#789bbd" opacity="0.14" r="2.84"></circle>
+<circle cx="162.02" cy="115.60" fill="#789bbd" opacity="0.20" r="3.02"></circle>
+<circle cx="82.21" cy="74.42" fill="#789bbd" opacity="0.25" r="2.78"></circle>
+<circle cx="249.88" cy="109.99" fill="#789bbd" opacity="0.13" r="3.02"></circle>
+<circle cx="387.66" cy="127.76" fill="#789bbd" opacity="0.15" r="2.84"></circle>
+<circle cx="295.57" cy="136.44" fill="#789bbd" opacity="0.19" r="2.95"></circle>
+<circle cx="458.71" cy="202.03" fill="#789bbd" opacity="0.22" r="2.88"></circle>
+<circle cx="24.86" cy="127.92" fill="#789bbd" opacity="0.25" r="2.85"></circle>
+<circle cx="216.79" cy="126.84" fill="#789bbd" opacity="0.16" r="1.93"></circle>
+<circle cx="474.50" cy="80.08" fill="#789bbd" opacity="0.16" r="2.29"></circle>
+<circle cx="58.62" cy="116.83" fill="#789bbd" opacity="0.24" r="2.67"></circle>
+<circle cx="257.26" cy="82.81" fill="#789bbd" opacity="0.20" r="3.06"></circle>
+<circle cx="81.75" cy="161.77" fill="#789bbd" opacity="0.23" r="3.06"></circle>
+<circle cx="227.20" cy="148.73" fill="#789bbd" opacity="0.25" r="2.03"></circle>
+<circle cx="465.81" cy="145.34" fill="#789bbd" opacity="0.11" r="2.63"></circle>
+<circle cx="493.90" cy="187.44" fill="#789bbd" opacity="0.15" r="2.75"></circle>
+<circle cx="272.91" cy="101.84" fill="#789bbd" opacity="0.17" r="3.01"></circle>
+<circle cx="229.67" cy="149.62" fill="#789bbd" opacity="0.13" r="1.98"></circle>
+<circle cx="81.55" cy="152.57" fill="#789bbd" opacity="0.25" r="2.28"></circle>
+<circle cx="274.44" cy="79.44" fill="#789bbd" opacity="0.14" r="2.27"></circle>
+<circle cx="372.28" cy="146.77" fill="#789bbd" opacity="0.11" r="2.05"></circle>
+<circle cx="343.32" cy="150.18" fill="#789bbd" opacity="0.12" r="2.56"></circle>
+<circle cx="205.36" cy="123.20" fill="#789bbd" opacity="0.14" r="2.24"></circle>
+<circle cx="53.35" cy="114.52" fill="#789bbd" opacity="0.13" r="2.47"></circle>
+<circle cx="62.57" cy="134.96" fill="#789bbd" opacity="0.21" r="2.00"></circle>
+<circle cx="311.61" cy="76.49" fill="#789bbd" opacity="0.26" r="2.88"></circle>
+<circle cx="239.52" cy="127.23" fill="#789bbd" opacity="0.11" r="2.14"></circle>
+<circle cx="242.04" cy="90.77" fill="#789bbd" opacity="0.13" r="2.19"></circle>
+<circle cx="289.12" cy="126.65" fill="#789bbd" opacity="0.19" r="2.40"></circle>
+<circle cx="460.70" cy="156.43" fill="#789bbd" opacity="0.26" r="2.74"></circle>
+<circle cx="187.38" cy="198.03" fill="#789bbd" opacity="0.09" r="2.69"></circle>
+<circle cx="468.64" cy="159.18" fill="#789bbd" opacity="0.17" r="2.80"></circle>
+<circle cx="348.19" cy="147.78" fill="#789bbd" opacity="0.15" r="2.41"></circle>
+<circle cx="162.07" cy="112.96" fill="#789bbd" opacity="0.18" r="3.05"></circle>
+<circle cx="96.20" cy="125.78" fill="#789bbd" opacity="0.24" r="2.20"></circle>
+<circle cx="24.70" cy="124.42" fill="#385f89" opacity="0.55" r="4.29"></circle>
+<circle cx="32.83" cy="127.32" fill="#6088ae" opacity="0.50" r="4.44"></circle>
+<circle cx="41.32" cy="128.35" fill="#385f89" opacity="0.55" r="3.88"></circle>
+<circle cx="52.11" cy="124.74" fill="#6088ae" opacity="0.45" r="3.89"></circle>
+<circle cx="57.11" cy="121.90" fill="#527ba3" opacity="0.48" r="3.73"></circle>
+<circle cx="65.04" cy="118.67" fill="#385f89" opacity="0.51" r="4.04"></circle>
+<circle cx="72.98" cy="121.26" fill="#466f9a" opacity="0.55" r="4.02"></circle>
+<circle cx="78.49" cy="127.90" fill="#6088ae" opacity="0.40" r="4.01"></circle>
+<circle cx="83.05" cy="135.15" fill="#527ba3" opacity="0.51" r="4.55"></circle>
+<circle cx="88.37" cy="141.93" fill="#385f89" opacity="0.49" r="4.13"></circle>
+<circle cx="99.63" cy="128.91" fill="#385f89" opacity="0.51" r="4.73"></circle>
+<circle cx="102.01" cy="120.40" fill="#385f89" opacity="0.42" r="4.35"></circle>
+<circle cx="105.58" cy="105.99" fill="#6088ae" opacity="0.45" r="4.00"></circle>
+<circle cx="107.77" cy="97.52" fill="#385f89" opacity="0.59" r="3.88"></circle>
+<circle cx="117.25" cy="87.29" fill="#6088ae" opacity="0.51" r="3.57"></circle>
+<circle cx="119.75" cy="95.77" fill="#466f9a" opacity="0.41" r="4.70"></circle>
+<circle cx="121.53" cy="104.70" fill="#527ba3" opacity="0.41" r="3.79"></circle>
+<circle cx="122.52" cy="110.54" fill="#527ba3" opacity="0.42" r="4.12"></circle>
+<circle cx="124.31" cy="122.29" fill="#466f9a" opacity="0.52" r="3.99"></circle>
+<circle cx="125.97" cy="134.19" fill="#6088ae" opacity="0.52" r="3.92"></circle>
+<circle cx="127.56" cy="145.75" fill="#527ba3" opacity="0.45" r="4.68"></circle>
+<circle cx="128.79" cy="154.49" fill="#466f9a" opacity="0.58" r="4.48"></circle>
+<circle cx="130.10" cy="163.24" fill="#6088ae" opacity="0.51" r="3.60"></circle>
+<circle cx="131.57" cy="171.95" fill="#385f89" opacity="0.49" r="3.57"></circle>
+<circle cx="134.19" cy="183.33" fill="#385f89" opacity="0.55" r="4.54"></circle>
+<circle cx="140.61" cy="179.84" fill="#385f89" opacity="0.55" r="4.65"></circle>
+<circle cx="142.32" cy="171.00" fill="#466f9a" opacity="0.58" r="3.87"></circle>
+<circle cx="143.67" cy="162.05" fill="#385f89" opacity="0.55" r="4.09"></circle>
+<circle cx="144.86" cy="152.98" fill="#385f89" opacity="0.47" r="4.14"></circle>
+<circle cx="145.57" cy="147.12" fill="#6088ae" opacity="0.47" r="4.51"></circle>
+<circle cx="146.64" cy="137.90" fill="#385f89" opacity="0.45" r="3.78"></circle>
+<circle cx="148.31" cy="123.00" fill="#385f89" opacity="0.53" r="4.38"></circle>
+<circle cx="148.94" cy="117.29" fill="#527ba3" opacity="0.49" r="3.90"></circle>
+<circle cx="149.98" cy="108.16" fill="#385f89" opacity="0.51" r="4.12"></circle>
+<circle cx="151.05" cy="99.06" fill="#6088ae" opacity="0.50" r="3.97"></circle>
+<circle cx="152.55" cy="87.32" fill="#466f9a" opacity="0.45" r="3.69"></circle>
+<circle cx="153.90" cy="78.27" fill="#385f89" opacity="0.45" r="4.38"></circle>
+<circle cx="154.97" cy="72.31" fill="#6088ae" opacity="0.55" r="4.26"></circle>
+<circle cx="160.84" cy="63.45" fill="#6088ae" opacity="0.48" r="3.91"></circle>
+<circle cx="163.26" cy="71.87" fill="#6088ae" opacity="0.59" r="3.88"></circle>
+<circle cx="164.85" cy="80.56" fill="#466f9a" opacity="0.50" r="4.59"></circle>
+<circle cx="166.20" cy="89.47" fill="#466f9a" opacity="0.45" r="4.08"></circle>
+<circle cx="166.99" cy="95.20" fill="#466f9a" opacity="0.42" r="4.58"></circle>
+<circle cx="167.79" cy="101.20" fill="#466f9a" opacity="0.53" r="3.64"></circle>
+<circle cx="169.37" cy="113.64" fill="#527ba3" opacity="0.42" r="4.69"></circle>
+<circle cx="170.52" cy="122.72" fill="#527ba3" opacity="0.56" r="4.28"></circle>
+<circle cx="171.32" cy="128.86" fill="#385f89" opacity="0.46" r="4.64"></circle>
+<circle cx="173.38" cy="143.72" fill="#527ba3" opacity="0.55" r="4.28"></circle>
+<circle cx="174.29" cy="149.55" fill="#466f9a" opacity="0.45" r="3.65"></circle>
+<circle cx="181.67" cy="170.19" fill="#466f9a" opacity="0.50" r="4.38"></circle>
+<circle cx="185.16" cy="162.39" fill="#6088ae" opacity="0.55" r="4.09"></circle>
+<circle cx="187.23" cy="153.82" fill="#385f89" opacity="0.59" r="4.34"></circle>
+<circle cx="188.42" cy="148.00" fill="#527ba3" opacity="0.45" r="3.73"></circle>
+<circle cx="190.08" cy="139.24" fill="#6088ae" opacity="0.46" r="3.75"></circle>
+<circle cx="192.30" cy="127.36" fill="#385f89" opacity="0.45" r="4.03"></circle>
+<circle cx="194.01" cy="118.78" fill="#6088ae" opacity="0.55" r="4.62"></circle>
+<circle cx="195.28" cy="113.02" fill="#466f9a" opacity="0.58" r="4.36"></circle>
+<circle cx="197.54" cy="104.66" fill="#527ba3" opacity="0.41" r="3.87"></circle>
+<circle cx="204.20" cy="97.99" fill="#385f89" opacity="0.52" r="3.77"></circle>
+<circle cx="208.09" cy="105.76" fill="#466f9a" opacity="0.47" r="4.04"></circle>
+<circle cx="210.75" cy="114.15" fill="#385f89" opacity="0.46" r="4.38"></circle>
+<circle cx="213.13" cy="122.52" fill="#385f89" opacity="0.47" r="3.93"></circle>
+<circle cx="217.41" cy="136.39" fill="#385f89" opacity="0.58" r="3.55"></circle>
+<circle cx="221.26" cy="144.20" fill="#385f89" opacity="0.55" r="3.98"></circle>
+<circle cx="227.73" cy="142.28" fill="#385f89" opacity="0.59" r="4.21"></circle>
+<circle cx="232.01" cy="131.53" fill="#527ba3" opacity="0.56" r="4.31"></circle>
+<circle cx="233.76" cy="125.92" fill="#527ba3" opacity="0.49" r="3.57"></circle>
+<circle cx="237.17" cy="114.79" fill="#385f89" opacity="0.57" r="3.69"></circle>
+<circle cx="240.22" cy="106.68" fill="#385f89" opacity="0.55" r="3.90"></circle>
+<circle cx="248.83" cy="108.23" fill="#527ba3" opacity="0.49" r="4.21"></circle>
+<circle cx="250.62" cy="113.81" fill="#6088ae" opacity="0.49" r="4.50"></circle>
+<circle cx="252.76" cy="122.23" fill="#385f89" opacity="0.52" r="3.91"></circle>
+<circle cx="254.70" cy="130.81" fill="#385f89" opacity="0.55" r="3.95"></circle>
+<circle cx="256.65" cy="139.44" fill="#527ba3" opacity="0.45" r="3.94"></circle>
+<circle cx="258.04" cy="145.13" fill="#385f89" opacity="0.41" r="4.48"></circle>
+<circle cx="261.96" cy="155.92" fill="#527ba3" opacity="0.54" r="4.01"></circle>
+<circle cx="268.99" cy="142.93" fill="#385f89" opacity="0.58" r="4.26"></circle>
+<circle cx="270.57" cy="134.13" fill="#527ba3" opacity="0.40" r="4.64"></circle>
+<circle cx="271.96" cy="125.30" fill="#6088ae" opacity="0.59" r="4.11"></circle>
+<circle cx="273.27" cy="116.43" fill="#385f89" opacity="0.47" r="3.65"></circle>
+<circle cx="274.58" cy="107.48" fill="#466f9a" opacity="0.50" r="4.61"></circle>
+<circle cx="276.40" cy="95.77" fill="#527ba3" opacity="0.46" r="4.37"></circle>
+<circle cx="278.74" cy="84.01" fill="#385f89" opacity="0.58" r="4.31"></circle>
+<circle cx="282.87" cy="78.91" fill="#6088ae" opacity="0.42" r="3.94"></circle>
+<circle cx="285.25" cy="87.34" fill="#527ba3" opacity="0.52" r="4.19"></circle>
+<circle cx="286.24" cy="93.28" fill="#527ba3" opacity="0.53" r="4.60"></circle>
+<circle cx="287.83" cy="105.33" fill="#6088ae" opacity="0.45" r="4.25"></circle>
+<circle cx="288.86" cy="114.52" fill="#527ba3" opacity="0.46" r="4.11"></circle>
+<circle cx="289.81" cy="123.68" fill="#6088ae" opacity="0.60" r="4.68"></circle>
+<circle cx="291.08" cy="136.43" fill="#527ba3" opacity="0.57" r="3.85"></circle>
+<circle cx="292.03" cy="146.05" fill="#6088ae" opacity="0.48" r="3.68"></circle>
+<circle cx="292.99" cy="155.39" fill="#385f89" opacity="0.59" r="3.90"></circle>
+<circle cx="295.05" cy="173.22" fill="#466f9a" opacity="0.55" r="4.37"></circle>
+<circle cx="296.91" cy="184.60" fill="#527ba3" opacity="0.55" r="4.63"></circle>
+<circle cx="302.74" cy="175.89" fill="#527ba3" opacity="0.54" r="4.42"></circle>
+<circle cx="303.78" cy="166.99" fill="#385f89" opacity="0.46" r="4.33"></circle>
+<circle cx="305.20" cy="151.77" fill="#6088ae" opacity="0.59" r="3.71"></circle>
+<circle cx="306.20" cy="139.68" fill="#6088ae" opacity="0.51" r="3.71"></circle>
+<circle cx="307.15" cy="127.30" fill="#385f89" opacity="0.45" r="4.55"></circle>
+<circle cx="307.86" cy="117.75" fill="#385f89" opacity="0.56" r="4.59"></circle>
+<circle cx="308.81" cy="104.99" fill="#385f89" opacity="0.58" r="4.71"></circle>
+<circle cx="309.53" cy="95.61" fill="#466f9a" opacity="0.40" r="4.50"></circle>
+<circle cx="310.24" cy="86.61" fill="#6088ae" opacity="0.52" r="4.36"></circle>
+<circle cx="311.04" cy="77.24" fill="#6088ae" opacity="0.59" r="3.58"></circle>
+<circle cx="311.91" cy="67.96" fill="#385f89" opacity="0.42" r="3.82"></circle>
+<circle cx="312.90" cy="59.08" fill="#466f9a" opacity="0.43" r="4.04"></circle>
+<circle cx="314.29" cy="50.24" fill="#527ba3" opacity="0.42" r="4.14"></circle>
+<circle cx="318.65" cy="55.48" fill="#385f89" opacity="0.55" r="4.69"></circle>
+<circle cx="319.72" cy="64.51" fill="#385f89" opacity="0.54" r="4.61"></circle>
+<circle cx="320.60" cy="73.81" fill="#6088ae" opacity="0.45" r="4.68"></circle>
+<circle cx="321.11" cy="80.02" fill="#6088ae" opacity="0.48" r="3.83"></circle>
+<circle cx="321.83" cy="89.37" fill="#527ba3" opacity="0.49" r="3.98"></circle>
+<circle cx="323.69" cy="116.70" fill="#527ba3" opacity="0.42" r="4.54"></circle>
+<circle cx="324.48" cy="128.98" fill="#527ba3" opacity="0.56" r="3.58"></circle>
+<circle cx="325.08" cy="138.19" fill="#527ba3" opacity="0.57" r="3.80"></circle>
+<circle cx="325.67" cy="147.28" fill="#466f9a" opacity="0.55" r="3.83"></circle>
+<circle cx="326.27" cy="156.11" fill="#527ba3" opacity="0.51" r="4.74"></circle>
+<circle cx="327.18" cy="168.89" fill="#527ba3" opacity="0.48" r="3.71"></circle>
+<circle cx="327.90" cy="178.02" fill="#385f89" opacity="0.43" r="3.87"></circle>
+<circle cx="329.68" cy="196.32" fill="#466f9a" opacity="0.55" r="4.12"></circle>
+<circle cx="331.07" cy="204.99" fill="#6088ae" opacity="0.55" r="4.29"></circle>
+<circle cx="334.76" cy="200.36" fill="#466f9a" opacity="0.49" r="4.12"></circle>
+<circle cx="335.83" cy="191.68" fill="#466f9a" opacity="0.42" r="4.64"></circle>
+<circle cx="336.70" cy="182.54" fill="#6088ae" opacity="0.53" r="3.70"></circle>
+<circle cx="337.22" cy="176.39" fill="#385f89" opacity="0.46" r="4.27"></circle>
+<circle cx="337.93" cy="167.08" fill="#527ba3" opacity="0.58" r="4.39"></circle>
+<circle cx="338.41" cy="160.45" fill="#385f89" opacity="0.49" r="4.62"></circle>
+<circle cx="339.00" cy="151.79" fill="#6088ae" opacity="0.46" r="4.43"></circle>
+<circle cx="339.80" cy="139.78" fill="#466f9a" opacity="0.59" r="3.73"></circle>
+<circle cx="340.39" cy="130.60" fill="#6088ae" opacity="0.55" r="4.07"></circle>
+<circle cx="341.58" cy="112.31" fill="#6088ae" opacity="0.52" r="4.25"></circle>
+<circle cx="342.37" cy="100.57" fill="#385f89" opacity="0.59" r="4.60"></circle>
+<circle cx="342.85" cy="93.84" fill="#6088ae" opacity="0.52" r="4.71"></circle>
+<circle cx="343.80" cy="81.37" fill="#466f9a" opacity="0.50" r="3.74"></circle>
+<circle cx="344.60" cy="72.21" fill="#385f89" opacity="0.45" r="3.88"></circle>
+<circle cx="345.87" cy="60.47" fill="#466f9a" opacity="0.57" r="4.72"></circle>
+<circle cx="348.84" cy="49.77" fill="#6088ae" opacity="0.41" r="4.38"></circle>
+<circle cx="351.50" cy="61.12" fill="#527ba3" opacity="0.40" r="3.96"></circle>
+<circle cx="352.53" cy="70.13" fill="#466f9a" opacity="0.53" r="3.72"></circle>
+<circle cx="353.13" cy="76.27" fill="#385f89" opacity="0.48" r="4.19"></circle>
+<circle cx="354.43" cy="91.61" fill="#466f9a" opacity="0.55" r="3.99"></circle>
+<circle cx="354.91" cy="97.66" fill="#466f9a" opacity="0.41" r="4.46"></circle>
+<circle cx="355.39" cy="103.87" fill="#385f89" opacity="0.50" r="4.34"></circle>
+<circle cx="355.86" cy="110.17" fill="#6088ae" opacity="0.50" r="3.81"></circle>
+<circle cx="356.34" cy="116.53" fill="#6088ae" opacity="0.50" r="4.36"></circle>
+<circle cx="357.05" cy="126.01" fill="#6088ae" opacity="0.40" r="4.27"></circle>
+<circle cx="358.00" cy="138.28" fill="#385f89" opacity="0.43" r="3.90"></circle>
+<circle cx="359.04" cy="150.64" fill="#6088ae" opacity="0.55" r="4.01"></circle>
+<circle cx="360.86" cy="168.70" fill="#6088ae" opacity="0.59" r="3.57"></circle>
+<circle cx="363.68" cy="183.25" fill="#466f9a" opacity="0.42" r="4.05"></circle>
+<circle cx="367.49" cy="174.21" fill="#6088ae" opacity="0.50" r="4.69"></circle>
+<circle cx="368.32" cy="168.48" fill="#385f89" opacity="0.45" r="4.56"></circle>
+<circle cx="369.75" cy="156.49" fill="#6088ae" opacity="0.46" r="4.02"></circle>
+<circle cx="370.38" cy="150.53" fill="#466f9a" opacity="0.42" r="4.48"></circle>
+<circle cx="371.02" cy="144.34" fill="#527ba3" opacity="0.48" r="4.48"></circle>
+<circle cx="372.60" cy="128.52" fill="#527ba3" opacity="0.45" r="3.73"></circle>
+<circle cx="373.56" cy="119.31" fill="#385f89" opacity="0.55" r="3.76"></circle>
+<circle cx="375.26" cy="104.56" fill="#6088ae" opacity="0.58" r="4.37"></circle>
+<circle cx="376.57" cy="95.55" fill="#6088ae" opacity="0.49" r="3.63"></circle>
+<circle cx="378.47" cy="87.08" fill="#385f89" opacity="0.42" r="3.97"></circle>
+<circle cx="384.54" cy="98.25" fill="#466f9a" opacity="0.58" r="3.64"></circle>
+<circle cx="386.88" cy="112.78" fill="#466f9a" opacity="0.56" r="4.22"></circle>
+<circle cx="388.67" cy="124.42" fill="#6088ae" opacity="0.54" r="4.52"></circle>
+<circle cx="390.14" cy="133.16" fill="#6088ae" opacity="0.56" r="4.09"></circle>
+<circle cx="392.76" cy="144.73" fill="#466f9a" opacity="0.53" r="3.65"></circle>
+<circle cx="399.82" cy="142.15" fill="#6088ae" opacity="0.48" r="3.74"></circle>
+<circle cx="402.87" cy="130.87" fill="#6088ae" opacity="0.42" r="4.36"></circle>
+<circle cx="404.34" cy="125.29" fill="#6088ae" opacity="0.54" r="3.66"></circle>
+<circle cx="406.96" cy="116.96" fill="#527ba3" opacity="0.59" r="4.57"></circle>
+<circle cx="412.43" cy="111.74" fill="#385f89" opacity="0.47" r="3.72"></circle>
+<circle cx="417.11" cy="118.97" fill="#385f89" opacity="0.42" r="4.40"></circle>
+<circle cx="420.88" cy="126.79" fill="#466f9a" opacity="0.55" r="3.70"></circle>
+<circle cx="429.45" cy="131.54" fill="#527ba3" opacity="0.44" r="3.99"></circle>
+<circle cx="435.24" cy="125.16" fill="#6088ae" opacity="0.44" r="4.75"></circle>
+<circle cx="442.11" cy="120.34" fill="#466f9a" opacity="0.55" r="3.67"></circle>
+<circle cx="449.60" cy="124.10" fill="#527ba3" opacity="0.44" r="4.27"></circle>
+<circle cx="456.90" cy="128.44" fill="#385f89" opacity="0.44" r="4.52"></circle>
+<circle cx="462.42" cy="127.24" fill="#385f89" opacity="0.55" r="3.99"></circle>
+<circle cx="469.72" cy="122.72" fill="#527ba3" opacity="0.45" r="4.49"></circle>
+<circle cx="477.97" cy="123.18" fill="#385f89" opacity="0.48" r="4.55"></circle>
+<circle cx="485.42" cy="127.46" fill="#385f89" opacity="0.48" r="3.89"></circle>
+<circle cx="493.64" cy="126.37" fill="#385f89" opacity="0.45" r="3.72"></circle>
+</svg></div><div class="project-body"><div class="project-title"><h3>Particle Synth</h3></div><p>A granular synthesizer developed using C++, JUCE, and CMake, available as both a standalone application and an AU/VST3 plugin.</p><div class="tags"><span>C++</span><span>JUCE</span><span>CMake</span></div><div class="links"><a href="https://github.com/WillChen5258/ParticleSynth" rel="noopener" target="_blank">GitHub Repository ↗</a><a href="https://youtu.be/KNFYtty3Qe0" rel="noopener" target="_blank">YouTube Demo ↗</a></div></div></article>
+<article class="project"><div class="project-art circuit"><span class="art-index">CIRCUIT BENDING &amp; PHYSICAL COMPUTING</span><svg aria-label="A smooth sine wave transitions into irregular angular peaks and flat horizontal segments" class="project-illustration" role="img" viewbox="0 0 520 230" xmlns="http://www.w3.org/2000/svg">
+<!-- One continuous signal: regular sine oscillations transition into sharp irregular angles and horizontal holds. -->
+<path d="M34 116 C48 116 48 76 66 76 S84 156 102 156 S120 76 138 76 S156 156 174 156 S192 76 210 76 S228 156 246 156 S260 116 272 116 L288 116 L300 58 L312 166 L326 166 L338 88 L350 88 L362 144 L376 65 L390 154 L406 154 L418 103 L432 103 L444 174 L457 78 L470 78 L487 116" fill="none" stroke="#a49378" stroke-linecap="round" stroke-linejoin="miter" stroke-width="4"></path>
+</svg></div><div class="project-body"><div class="project-title"><h3>Circuit Breaker</h3></div><p>An EDM composition created by sampling a circuit-bent Elenco SP-1A, produced in Logic Pro, and performed using a custom-built Arduino controller with Max/MSP.</p><div class="tags"><span>Arduino</span><span>Max/MSP</span><span>Logic Pro</span><span>Elenco SP-1A</span></div><div class="links"><a href="https://youtu.be/TzApb0Afplo" rel="noopener" target="_blank">YouTube Demo ↗</a></div></div></article>
+</div></section>
+<section class="section wrap ab-side-b" data-record-side="b" id="credits"><div class="ab-side-stamp">TRACK 01 / PRODUCTION · RECORDING · MIXING · MASTERING</div><div class="section-heading"><h2>Selected Releases</h2></div><div class="credits-grid"><article class="credit-card"><a aria-label="Open Goldilocks Zone" class="credit-art gold" data-spotify-art="https://open.spotify.com/album/39qVKzphIblnKm1ZrLqExg" href="https://open.spotify.com/album/39qVKzphIblnKm1ZrLqExg" rel="noopener noreferrer" target="_blank"><img alt="Goldilocks Zone official Spotify cover artwork" class="spotify-cover-image" loading="lazy" referrerpolicy="no-referrer"/><span class="credit-cover-title">GOLDILOCKS ZONE</span></a><h3>Goldilocks Zone</h3><p class="credit-role">Vocal Producer · Recording Engineer · Mixing Engineer</p></article><article class="credit-card"><a aria-label="Open Night &amp; Light" class="credit-art night" data-spotify-art="https://open.spotify.com/album/4W9yiz1ksKAxJTaO65kvrH" href="https://open.spotify.com/album/4W9yiz1ksKAxJTaO65kvrH" rel="noopener noreferrer" target="_blank"><img alt="Night &amp; Light official Spotify cover artwork" class="spotify-cover-image" loading="lazy" referrerpolicy="no-referrer"/><span class="credit-cover-title">NIGHT &amp; LIGHT</span></a><h3>Night &amp; Light</h3><p class="credit-role">Recording Engineer</p></article><article class="credit-card"><a aria-label="Open Let it Snow!" class="credit-art christmas" data-spotify-art="https://open.spotify.com/track/28JBntrH6eNZm8DvftpqQW" href="https://open.spotify.com/track/28JBntrH6eNZm8DvftpqQW" rel="noopener noreferrer" target="_blank"><img alt="Let it Snow! official Spotify cover artwork" class="spotify-cover-image" loading="lazy" referrerpolicy="no-referrer"/><span class="credit-cover-title">LET IT SNOW!</span></a><h3>Let it Snow!</h3><p class="credit-role">Recording Engineer</p></article><article class="credit-card"><a aria-label="Open Sleigh Ride" class="credit-art christmas" data-spotify-art="https://open.spotify.com/track/1oKjws3wNNn9pc4fkmIt6V" href="https://open.spotify.com/track/1oKjws3wNNn9pc4fkmIt6V" rel="noopener noreferrer" target="_blank"><img alt="Sleigh Ride official Spotify cover artwork" class="spotify-cover-image" loading="lazy" referrerpolicy="no-referrer"/><span class="credit-cover-title">SLEIGH RIDE</span></a><h3>Sleigh Ride</h3><p class="credit-role">Recording Engineer</p></article><article class="credit-card"><a aria-label="Open I'll Be Home For Christmas" class="credit-art christmas" data-spotify-art="https://open.spotify.com/track/5VeZbJifbyQI2Dzoe79jc9" href="https://open.spotify.com/track/5VeZbJifbyQI2Dzoe79jc9" rel="noopener noreferrer" target="_blank"><img alt="I'll Be Home For Christmas official Spotify cover artwork" class="spotify-cover-image" loading="lazy" referrerpolicy="no-referrer"/><span class="credit-cover-title">I'LL BE HOME FOR CHRISTMAS</span></a><h3>I'll Be Home For Christmas</h3><p class="credit-role">Recording Engineer</p></article><article class="credit-card"><a aria-label="Open Heartache Avenue" class="credit-art heart" data-spotify-art="https://open.spotify.com/album/0kb9IpDmPCpzKgW7w6URMZ" href="https://open.spotify.com/album/0kb9IpDmPCpzKgW7w6URMZ" rel="noopener noreferrer" target="_blank"><img alt="Heartache Avenue official Spotify cover artwork" class="spotify-cover-image" loading="lazy" referrerpolicy="no-referrer"/><span class="credit-cover-title">HEARTACHE AVENUE</span></a><h3>Heartache Avenue</h3><p class="credit-role">Violinist</p></article><article class="credit-card"><a aria-label="Open 一切" class="credit-art yiqie" href="https://music.163.com/song?id=2610522389" rel="noopener noreferrer" target="_blank"><img alt="一切 — Qingyun Xia cover artwork" loading="lazy" src="assets/一切.jpg"/></a><h3>一切</h3><p class="credit-role">Vocal Producer · Recording Engineer</p></article></div><div aria-label="Selected music videos; scroll horizontally" class="video-track" id="video-track" tabindex="0"><article class="video-card"><a aria-label="Watch Goldilocks Zone official MV on YouTube" class="video-thumb" href="https://youtu.be/yw4CFbJOjdQ" rel="noopener noreferrer" target="_blank"><img alt="Goldilocks Zone official music video thumbnail" loading="lazy" src="https://i.ytimg.com/vi/yw4CFbJOjdQ/hqdefault.jpg"/><span aria-hidden="true" class="video-play">▶</span></a><h3>Goldilocks Zone (Official MV)</h3><p class="video-role">Vocal Producer · Recording Engineer · Mixing Engineer</p></article><article class="video-card"><a aria-label="Watch I Believe cover on YouTube" class="video-thumb" href="https://youtu.be/JmsOhbZrMuI" rel="noopener noreferrer" target="_blank"><img alt="I Believe cover video thumbnail" loading="lazy" src="https://i.ytimg.com/vi/JmsOhbZrMuI/hqdefault.jpg"/><span aria-hidden="true" class="video-play">▶</span></a><h3>I Believe (Church Acoustic Cover)</h3><p class="video-role">Mixing Engineer · Mastering Engineer</p></article><article class="video-card"><a aria-label="Watch 连名带姓 cover on YouTube" class="video-thumb" href="https://youtu.be/_I98BAYOmiY" rel="noopener noreferrer" target="_blank"><img alt="连名带姓 cover video thumbnail" loading="lazy" src="https://i.ytimg.com/vi/_I98BAYOmiY/hqdefault.jpg"/><span aria-hidden="true" class="video-play">▶</span></a><h3>连名带姓 (Studio Acoustic Cover)</h3><p class="video-role">Recording Engineer · Mixing Engineer · Mastering Engineer</p></article></div></section><section class="section wrap ab-side-b" data-record-side="b" id="others"><div class="ab-side-stamp">TRACK 02 / GAME · FILM · LIVE SOUND</div><div class="section-heading"><h2>Selected Projects</h2></div><div aria-label="Interactive project showcase" class="showcase-lab" id="showcase-lab" tabindex="0"><div class="showcase-toolbar"><div aria-label="Filter projects" class="showcase-controls"><button aria-pressed="true" data-filter="All Works" type="button">All Works <span class="filter-count">10</span></button><button aria-pressed="false" data-filter="Game" type="button">Game <span class="filter-count">4</span></button><button aria-pressed="false" data-filter="Film" type="button">Film <span class="filter-count">3</span></button><button aria-pressed="false" data-filter="Live Sound" type="button">Live Sound <span class="filter-count">3</span></button></div><button aria-expanded="false" id="showcase-view-toggle" type="button">View in Grid Gallery ↗</button></div><div aria-live="polite" class="showcase-stage flow-stage" id="showcase-stage"></div><div class="showcase-meta" id="showcase-meta"><div class="showcase-info"></div></div><div class="" id="showcase-aux"></div><div class="showcase-all-grid" hidden="" id="showcase-grid"></div></div></section><section class="contact section wrap" id="contact"><div class="section-label">CONTACT</div><h2>Let's make<br/>something <em>sound.</em></h2><p>Interested in research, collaboration, or building creative audio tools?</p><div class="contact-links"><a href="mailto:willchen5258@gmail.com">Email ↗</a><a href="https://github.com/WillChen5258" rel="noopener" target="_blank">GitHub ↗</a></div></section>
+</main><footer class="wrap"><span>© <span id="year"></span> WILL CHEN</span><span>DESIGNED FOR SOUND &amp; CURIOSITY</span></footer>
+</body></html>
