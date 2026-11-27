@@ -538,3 +538,68 @@ body{background-color:var(--paper);background-image:url('assets/paper-fibers.png
 .mast-sections a:hover,.mast-sections a:focus-visible{border-bottom-color:currentColor}
 #home,#research,#projects,#credits,#selected-projects,#contact{scroll-margin-top:100px}
 @media(max-width:900px){.masthead{flex-wrap:wrap;row-gap:0;padding-block:8px}.mast-sections{order:3;flex:0 0 100%;justify-content:flex-start;overflow-x:auto;scrollbar-width:thin;gap:18px}.mast-sections a{padding:8px 0}.masthead .wordmark{margin-right:auto}#home,#research,#projects,#credits,#selected-projects,#contact{scroll-margin-top:120px}}
+
+/* 16.6 — right-aligned navigation and balanced biography / portrait */
+@media (min-width: 781px) {
+  .masthead .mast-sections { justify-content:flex-end; margin-left:auto; flex:0 1 auto; }
+  .masthead .mast-contact { margin-left:clamp(8px,1.4vw,22px); }
+  .composer-profile { grid-template-columns:minmax(0,1fr) minmax(0,300px); column-gap:clamp(24px,4vw,48px); align-items:center; }
+  .composer-bio { grid-column:1; grid-row:1; min-width:0; }
+  .portrait-stage { grid-column:2; grid-row:1; width:100%; justify-self:end; }
+  .composer-portrait { max-width:none; width:100%; }
+  .composer-bio .bio-full { max-width:none; }
+}
+@media (max-width: 780px) {
+  .masthead .mast-sections { justify-content:flex-end; }
+  .composer-profile { display:flex; flex-direction:column-reverse; align-items:stretch; }
+  .portrait-stage { align-self:flex-end; width:min(100%,235px); }
+  .composer-portrait { max-width:none; width:100%; }
+}
+
+/* 16.7 — portrait left, biography right; retain right-aligned navigation */
+@media (min-width: 781px) {
+  .composer-profile { grid-template-columns:minmax(0,300px) minmax(0,1fr); }
+  .portrait-stage { grid-column:1; grid-row:1; justify-self:start; }
+  .composer-bio { grid-column:2; grid-row:1; }
+}
+@media (max-width: 780px) {
+  .composer-profile { flex-direction:column; }
+  .portrait-stage { align-self:flex-start; }
+}
+
+/* 16.8 — restored interactive Cover Flow for Selected Projects */
+.flow-toolbar-actions{display:flex;align-items:center;gap:20px;margin-left:auto}.flow-navigation{display:flex;align-items:center;gap:8px;white-space:nowrap}.flow-navigation[hidden]{display:none!important}.flow-counter{font:10px var(--mono);min-width:54px;text-align:center}.showcase-stage.flow-stage{display:flex;align-items:center;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:calc((100% - min(440px,75%))/2);padding:40px max(12px,calc((100% - min(440px,75%))/2)) 44px;perspective:1200px;scrollbar-width:thin}.flow-stage .score-work{flex:0 0 min(440px,75%);scroll-snap-align:center;border-top:0;padding:0 12px;transform:perspective(1000px) rotateY(calc(var(--flow-offset,0) * -12deg)) scale(.83);transform-origin:center center;opacity:.6;filter:grayscale(.24);transition:transform .38s ease,opacity .38s ease,filter .38s ease;cursor:pointer}.flow-stage .score-work.is-active{transform:perspective(1000px) rotateY(0) scale(1);opacity:1;filter:none;z-index:2}.flow-stage .score-work-image{box-shadow:0 10px 25px #24272220}.flow-stage .score-work.is-active .score-work-image{box-shadow:0 15px 30px #2427222b}.flow-stage .score-work h3{font-size:clamp(24px,2.5vw,34px)}.flow-stage .score-work p{font-size:11px}.flow-stage .score-work:not(.is-active) h3,.flow-stage .score-work:not(.is-active) p,.flow-stage .score-work:not(.is-active)>span,.flow-stage .score-work:not(.is-active)>a{opacity:.7}@media(max-width:700px){.flow-toolbar-actions{gap:6px;flex-wrap:wrap}.showcase-stage.flow-stage{scroll-padding-inline:12%;padding-inline:12%}.flow-stage .score-work{flex-basis:76%;padding:0 6px}.flow-navigation{gap:2px}}@media(prefers-reduced-motion:reduce){.flow-stage .score-work{transform:none!important;filter:none!important;opacity:1!important}}
+
+
+/* Version 16.9 — original Vinyl 12.0 Cover Flow 5.1 mechanism.
+   Native scroll snap, three-cycle infinite rail and sticky 3D image plane. */
+#showcase-lab .showcase-stage.flow-stage{display:block;position:relative;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-padding-inline:0;padding:0;height:390px;min-height:390px;scroll-behavior:auto;scrollbar-width:none;overscroll-behavior-x:contain;touch-action:pan-x pan-y;perspective:none;}
+#showcase-lab .flow-stage::-webkit-scrollbar{display:none}
+#showcase-lab .flow-visual{position:sticky;left:0;top:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;perspective:1100px;pointer-events:none;z-index:2}
+#showcase-lab .flow-native-rail{display:flex;height:1px;margin-top:-1px;width:max-content;pointer-events:none}
+#showcase-lab .flow-snap-point{flex:none;height:1px;scroll-snap-align:start}
+#showcase-lab .flow-item{position:absolute;width:min(64%,630px);height:350px;flex:none;border:0;border-radius:0;padding:0;background:transparent;overflow:hidden;box-shadow:none;cursor:pointer;transform-origin:center;transition:none!important;animation:none!important;will-change:transform,opacity;backface-visibility:hidden;transform-style:preserve-3d;pointer-events:auto}
+#showcase-lab .flow-item .showcase-image{width:100%;height:100%;display:block;object-fit:cover;filter:none}
+#showcase-lab .flow-item:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+#showcase-lab .showcase-meta{display:flex;justify-content:center;text-align:center;margin:8px 0 20px}
+#showcase-lab .showcase-info{width:100%;text-align:center}
+#showcase-lab .showcase-info h3{font:clamp(24px,2.5vw,34px)/1.1 var(--serif);font-weight:normal;margin:8px 0}
+#showcase-lab .showcase-info p{font:12px/1.5 var(--mono);margin:0}
+#showcase-lab .showcase-kicker{font:10px var(--mono);color:var(--red);letter-spacing:.08em}
+#showcase-lab .showcase-cta{display:inline-block;margin-top:12px;font:11px var(--mono)}
+#showcase-lab .showcase-grid-card{min-width:0}
+#showcase-lab .showcase-grid-preview{width:100%;aspect-ratio:1.45;overflow:hidden}
+#showcase-lab .showcase-grid-preview img{width:100%;height:100%;object-fit:cover}
+#showcase-lab .showcase-grid-category{font:10px var(--mono);color:var(--red);margin-top:10px}
+#showcase-lab .showcase-grid-card h4{font:26px/1.1 var(--serif);font-weight:normal;margin:8px 0}
+#showcase-lab .showcase-grid-card p{font:12px/1.5 var(--mono)}
+#showcase-lab .showcase-grid-card a{font:11px var(--mono)}
+@media(max-width:650px){#showcase-lab .showcase-stage.flow-stage{height:230px;min-height:230px}#showcase-lab .flow-item{height:210px;width:76%}}
+@media(prefers-reduced-motion:reduce){#showcase-lab .flow-item{transition:none!important;animation:none!important}}
+
+/* 17.0 — original unobtrusive scrolling instruction, without arrows/counter */
+.flow-scroll-hint{font:10px var(--mono);letter-spacing:.09em;white-space:nowrap;color:inherit}
+
+/* 17.1 — all top-menu links share one nav group and identical spacing */
+.masthead .mast-sections{gap:clamp(10px,1.6vw,26px)}
+@media(max-width:900px){.masthead .mast-sections{gap:18px}}

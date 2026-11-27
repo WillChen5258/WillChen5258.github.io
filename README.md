@@ -49,3 +49,20 @@ Version 16.3: Added restrained colored backgrounds to Vision-to-Music, Particle 
 
 
 Version 16.5: Added About, Research, Creative Coding, Selected Releases, and Selected Projects links to the sticky top menu. Contact retained. Mobile menu scrolls horizontally without enlarging typography.
+
+
+Version 16.6: navigation links aligned right; portrait placed to the right of biography with consistent column spacing, and right-aligned on mobile.
+
+Version 16.7: Portrait returned to the left and biography to the right on desktop. On mobile the portrait precedes the biography. Right-aligned top navigation retained.
+
+
+Version 16.8: Restored centered, interactive Cover Flow in Selected Projects, with adjacent angled cards, navigation arrows, counter, scroll/swipe and keyboard navigation. Existing Grid Gallery toggle and category filters remain.
+
+
+Version 16.9: Restored original Vinyl 12.0 Cover Flow 5.1 native-scroll, three-cycle infinite rail, sticky 3D plane, and centered project metadata.
+
+Version 17.0: Replaced carousel arrows/counter with SCROLL TO EXPLORE →; TOC Selected Projects links now select their corresponding Cover Flow project and scroll to gallery.
+
+Version 17.1: Contact is now a standard navigation item, with the same typography and spacing as the other section links.
+
+Version 17.2: Restored missing 一切 album artwork asset.
