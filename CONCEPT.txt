@@ -1,5 +1,0 @@
-SIDE A / SIDE B — SLEEVE EDITION
-
-Side A: Research + Creative Coding. Side B: Production Credits + Additional Work.
-All original assets, project links, gallery and existing JS preserved.
-Open index.html in a browser.

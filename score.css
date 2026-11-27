@@ -1,0 +1,540 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Libre+Caslon+Display&display=swap');
+:root{--paper:#e9e4d7;--ink:#242722;--faded:#696b61;--red:#9c3f30;--rule:#aaa89b;--body:'DM Sans',Arial,sans-serif;--serif:'Libre Caslon Display',Georgia,serif;--mono:'DM Mono',monospace}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:var(--body);background:var(--paper);background-image:url('assets/score-grain.svg');background-size:240px}a{color:inherit}button{font:inherit}::selection{background:var(--red);color:var(--paper)}.masthead{height:65px;display:flex;justify-content:space-between;align-items:center;padding:0 clamp(20px,5vw,90px);border-bottom:2px solid var(--ink);font:11px var(--mono);letter-spacing:.08em;background:var(--paper);position:relative;z-index:20}.masthead a{text-decoration:none}.wordmark{font-weight:bold;font-size:14px}.wordmark span{font-weight:normal;font-size:10px}.mast-center{opacity:.7}.mast-contact{border-bottom:1px solid}.opening{min-height:calc(100svh - 65px);padding:28px clamp(20px,5vw,90px) 22px;max-width:1600px;margin:auto}.edition,.opening-bottom{display:flex;justify-content:space-between;font:10px var(--mono);letter-spacing:.08em}.hero-title{display:grid;grid-template-columns:1fr auto;position:relative;align-items:end;margin:28px 0 0;border-top:1px solid var(--ink)}.hero-pre{position:absolute;top:10px;left:0;font:12px var(--mono)}h1{font:clamp(130px,24vw,390px)/.88 var(--serif);letter-spacing:-.095em;margin:26px 0 0 -12px;font-weight:normal}.period{color:var(--red)}.hero-side{font:11px/1.8 var(--mono);letter-spacing:.05em;text-align:right;padding-bottom:20px}.hero-intro{font:clamp(19px,2.4vw,33px)/1.15 var(--serif);margin:4px 0 30px}.hero-intro em{font-style:italic;color:var(--red)}.score-shell{border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:12px 0 14px}.score-head,.score-bottom{display:flex;justify-content:space-between;align-items:center;font:10px var(--mono);letter-spacing:.04em}.staff-wrap{height:185px;position:relative;margin:10px 0 0;overflow:visible}.staff-lines{position:absolute;left:0;right:0;top:50px;height:82px;background:repeating-linear-gradient(to bottom,var(--ink) 0 1px,transparent 1px 20px);border-bottom:1px solid var(--ink);pointer-events:none}.clef{position:absolute;top:17px;left:14px;font:128px/1 Georgia,serif;z-index:1}.note{position:absolute;top:0;display:block;width:170px;height:170px;text-decoration:none;z-index:3;transition:transform .2s}.note-a{left:34%}.note-b{left:72%}.note:hover,.note:focus-visible{transform:translateY(-9px);outline:none}.notehead{position:absolute;width:38px;height:27px;border-radius:50%;background:var(--ink);transform:rotate(-24deg);top:78px;left:10px}.stem{position:absolute;width:3px;height:84px;background:var(--ink);top:2px;left:46px}.note-b .notehead{top:57px}.note-b .stem{top:-19px}.note-caption{position:absolute;top:121px;left:0;white-space:nowrap;font:12px var(--mono);font-weight:bold;letter-spacing:.02em}.note-caption small{display:block;margin-top:4px;font:10px var(--mono);color:var(--red)}.note:hover .notehead,.note:hover .stem{background:var(--red)}.rest-mark{position:absolute;left:60%;top:51px;font:50px Georgia}.playhead{position:absolute;top:23px;bottom:30px;width:2px;background:var(--red);left:0;opacity:0;z-index:2;pointer-events:none}.score-shell.playing .playhead{opacity:1;animation:scan 5s linear infinite}@keyframes scan{to{left:100%}}#play-score{border:1px solid var(--ink);padding:8px 12px;background:none;font:10px var(--mono);cursor:pointer}#play-score:hover{background:var(--ink);color:var(--paper)}.movement-index{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:34px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}.movement-index a{padding:15px 24px 18px 0;position:relative;text-decoration:none;display:flex;flex-direction:column;gap:4px}.movement-index a+a{border-left:1px solid var(--ink);padding-left:28px}.movement-index a span{font:10px var(--mono);color:var(--red)}.movement-index strong{font:clamp(30px,4vw,62px)/1 var(--serif);font-weight:normal}.movement-index em{font:11px var(--mono);font-style:normal}.movement-index b{position:absolute;right:18px;top:25px;font-size:22px;font-weight:normal}.movement-index a:hover strong{font-style:italic}.opening-bottom{margin-top:22px}.movement-banner{min-height:460px;padding:60px clamp(20px,7vw,110px);background:#252924;color:#ede9dd;display:grid;grid-template-columns:1fr 2fr;position:relative;align-items:center;column-gap:10px;border-top:10px double #ede9dd}.movement-banner>span:first-child{font:11px var(--mono);align-self:start}.movement-banner>strong{font:clamp(150px,22vw,320px)/.8 var(--serif);grid-row:1/4;grid-column:1;align-self:center;font-weight:normal;opacity:.26}.movement-banner h2{grid-column:2;grid-row:1/3;z-index:1;font:clamp(90px,12vw,210px)/.76 var(--serif);font-weight:normal;letter-spacing:-.055em;margin:50px 0 20px}.movement-banner h2 i{color:#c0a68b;font-weight:normal}.movement-banner p{grid-column:2;grid-row:3;font:13px var(--mono);text-transform:uppercase}.movement-banner .tempo{position:absolute;bottom:30px;right:6%;font:11px var(--mono)}.movement-b{background:#703f35}.movement-b h2 i{color:#e1caa4}.section.wrap,.contact.section.wrap{max-width:1460px;margin:auto;padding:70px clamp(20px,6vw,100px) 90px;border-bottom:2px solid var(--ink)}.record-catalog{display:flex;justify-content:space-between;border-top:2px solid var(--ink);padding-top:8px;font:10px var(--mono);letter-spacing:.07em}.ab-side-stamp{font:11px var(--mono);color:var(--red);margin-top:35px}.section-heading{border-bottom:1px solid var(--ink);margin-bottom:32px}.section-heading h2{font:clamp(58px,8vw,130px)/.9 var(--serif);letter-spacing:-.045em;font-weight:normal;margin:14px 0 30px;max-width:1050px}.featured{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,90px);align-items:start}.featured-art{min-height:280px;background:#d5d7ce;display:grid;place-items:center;border:1px solid var(--ink);padding:18px}.featured-art svg{max-width:100%;height:auto}.featured-copy h3{font:clamp(35px,4vw,62px)/1 var(--serif);font-weight:normal;margin:0 0 20px}.featured-copy p,.project-body p{font-size:15px;line-height:1.65;max-width:650px}.tags{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.tags span{border-bottom:1px solid var(--ink);padding:4px 0;font:10px var(--mono)}.links{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.links a,.contact-links a{border:1px solid var(--ink);padding:9px 12px;text-decoration:none;font:10px var(--mono);text-transform:uppercase}.links a:hover,.contact-links a:hover{background:var(--ink);color:var(--paper)}.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}.project{border-bottom:1px solid var(--ink);padding:28px 26px 36px 0}.project:nth-child(even){border-left:1px solid var(--ink);padding-left:26px;padding-right:0}.project-art{height:250px;position:relative;overflow:hidden;background:#d5d4c7;filter:saturate(.72)}.project-art .art-index{position:absolute;top:12px;left:12px;font:10px var(--mono);z-index:3;background:var(--paper);padding:5px}.project-body h3{font:clamp(38px,5vw,74px)/1 var(--serif);font-weight:normal;margin:15px 0}.project-art *{max-width:100%}.credits-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 24px}.credit-card{min-width:0;border-top:1px solid var(--ink);padding-top:12px}.credit-art{display:flex;aspect-ratio:1;position:relative;background:#5a4d40;overflow:hidden;text-decoration:none;align-items:center;justify-content:center}.credit-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.credit-cover-title{z-index:1;font:clamp(15px,2vw,26px) var(--serif);text-align:center;color:white;padding:12px;text-shadow:0 1px 6px #333}.credit-card h3{font:clamp(27px,3vw,42px)/1.05 var(--serif);font-weight:normal;margin:13px 0 6px}.credit-role,.credit-card p{font:12px/1.6 var(--mono)}.video-track{display:flex;overflow-x:auto;gap:22px;padding:10px 0 25px;scroll-snap-type:x proximity}.video-card{min-width:280px;max-width:420px;flex:0 0 33%;scroll-snap-align:start}.video-card img{width:100%;display:block}.video-card a{text-decoration:none}.showcase-lab{margin-top:25px}.showcase-toolbar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:12px 0}.showcase-controls{display:flex;gap:8px;flex-wrap:wrap}.showcase-toolbar button{border:0;background:none;padding:8px;cursor:pointer;font:11px var(--mono);color:var(--ink)}.showcase-toolbar button[aria-pressed=true],.showcase-toolbar button:hover{background:var(--ink);color:var(--paper)}.showcase-track{display:flex;overflow-x:auto;gap:20px;padding:28px 0;scroll-snap-type:x proximity}.showcase-card{flex:0 0 min(430px,80vw);scroll-snap-align:start}.showcase-card img{width:100%;height:260px;object-fit:cover;filter:saturate(.75)}.showcase-card h3{font:36px var(--serif);font-weight:normal}.showcase-card a{text-decoration:none}.showcase-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.showcase-grid .showcase-card{min-width:0}.showcase-grid .showcase-card img{height:190px}.showcase-lab [hidden]{display:none!important}.section-label{font:12px var(--mono)}.contact h2{font:clamp(70px,10vw,160px)/.85 var(--serif);font-weight:normal;letter-spacing:-.05em;margin:20px 0}.contact p{font:16px var(--body)}.contact-links{display:flex;gap:10px}.site-footer{padding:22px clamp(20px,5vw,90px);display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font:10px var(--mono);background:var(--ink);color:var(--paper)}.site-footer a{text-decoration:none}.reading-progress{position:fixed;top:0;left:0;height:3px;background:var(--red);width:0;z-index:50}.art-index{font-family:var(--mono)}@media(max-width:760px){.mast-center{display:none}.hero-title{display:block}.hero-side{display:none}h1{font-size:clamp(105px,26vw,200px)}.hero-intro{margin:20px 0}.staff-wrap{height:190px}.clef{left:-8px;font-size:105px;top:28px}.note-a{left:27%}.note-b{left:68%}.note-caption{font-size:9px}.note-caption small{font-size:8px}.score-head,.score-bottom{font-size:8px}.movement-index{grid-template-columns:1fr}.movement-index a+a{border-left:0;border-top:1px solid var(--ink);padding-left:0}.movement-banner{min-height:360px;display:block;padding-top:55px}.movement-banner>strong{position:absolute;top:105px;left:6%;font-size:180px}.movement-banner h2{position:relative;margin:60px 0 10px 28%;font-size:clamp(75px,14vw,130px)}.movement-banner p{margin-left:28%}.featured,.project-grid{grid-template-columns:1fr}.project:nth-child(even){border-left:0;padding-left:0}.credits-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.showcase-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.video-card{flex-basis:75%}}@media(max-width:460px){.credits-grid,.showcase-grid{grid-template-columns:1fr}.edition,.opening-bottom{font-size:8px}.staff-wrap{overflow:hidden}.note-b{left:65%}.note-caption{white-space:normal;width:125px}.score-bottom span{max-width:160px}.section-heading h2{font-size:58px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}.showcase-stage{display:flex;overflow-x:auto;gap:24px;scroll-snap-type:x proximity;padding:30px 0}.score-work{flex:0 0 min(410px,82vw);scroll-snap-align:start;border-top:1px solid var(--ink);padding-top:12px}.score-work-image{width:100%;aspect-ratio:1.45;overflow:hidden;background:#ccc}.score-work-image img{width:100%;height:100%;object-fit:cover;filter:saturate(.7)}.score-work>span{font:10px var(--mono);color:var(--red);display:block;margin-top:14px}.score-work h3{font:clamp(27px,3vw,43px)/1.05 var(--serif);font-weight:normal;margin:9px 0}.score-work p{font:12px/1.5 var(--mono)}.score-work>a{font:10px var(--mono);display:inline-block;margin-top:12px}.showcase-all-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:25px 0}.showcase-all-grid .score-work{min-width:0}.showcase-all-grid[hidden],.showcase-stage[hidden]{display:none!important}.showcase-meta[hidden]{display:none!important}@media(max-width:750px){.showcase-all-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:460px){.showcase-all-grid{grid-template-columns:1fr}}
+/* 14.1 — Engraved Score: every page is a continuation of one printed musical work. */
+:root{--paper:#e8e2d3;--ink:#29271f;--faded:#666155;--red:#7e3c32;--rule:#aaa294;--serif:'Libre Caslon Display',Georgia,serif}
+html{background:#d6cebd}body{background-color:var(--paper);background-image:linear-gradient(90deg,rgba(80,64,42,.025),transparent 10%,transparent 90%,rgba(80,64,42,.025)),url('assets/engraved-paper.png');background-size:100% 100%,768px 768px;box-shadow:inset 0 0 110px rgba(81,60,32,.085)}
+.masthead{background:transparent;border-bottom:3px double var(--ink);height:72px}
+.opening{padding-top:38px}.hero-title{border-top:3px double var(--ink)}.hero-pre{letter-spacing:.2em}.hero-intro{font-style:italic}
+.score-shell{border-top:5px double var(--ink);border-bottom:5px double var(--ink);padding:18px 0 23px}
+.staff-wrap{margin-top:25px}.staff-lines{background:repeating-linear-gradient(to bottom,var(--ink) 0 1px,transparent 1px 20px);border-bottom:1px solid var(--ink)}
+.movement-index{border-top:3px double var(--ink);border-bottom:3px double var(--ink)}
+.movement-index a{padding-top:23px;padding-bottom:24px}.movement-index a span{letter-spacing:.13em}
+/* No dark digital panels: movement titles become actual printed score title pages. */
+.movement-banner,.movement-banner.movement-b{min-height:390px;background:transparent;color:var(--ink);border-top:7px double var(--ink);border-bottom:3px double var(--ink);padding-top:55px;padding-bottom:55px;overflow:hidden}
+.movement-banner>strong{color:var(--ink);opacity:.12;font-size:clamp(140px,22vw,300px)}
+.movement-banner h2{font-style:normal;letter-spacing:-.045em;font-size:clamp(88px,12vw,190px)}
+.movement-banner h2 i,.movement-b h2 i{color:var(--ink);font-style:italic}
+.movement-banner p{font-family:var(--serif);font-size:clamp(20px,2.6vw,36px);text-transform:none;font-style:italic}
+.movement-banner .tempo{font-style:italic;letter-spacing:.1em}
+.movement-ornament{position:absolute;right:8%;top:24px;font:28px Georgia,serif;letter-spacing:.5em;opacity:.65}
+.section.wrap,.contact.section.wrap{padding-top:36px;border-bottom:5px double var(--ink)}
+.record-catalog{border-top:3px double var(--ink);padding-top:12px;letter-spacing:.11em}
+.ab-side-stamp{font-style:italic;font-family:var(--serif);font-size:20px;text-transform:none;letter-spacing:0;color:var(--ink)}
+.section-heading{border-bottom:3px double var(--ink);margin-bottom:42px}
+.section-heading h2{font-size:clamp(55px,7.5vw,116px);letter-spacing:-.045em;margin-bottom:22px}
+.featured,.project-grid,.credits-grid{position:relative}
+.featured-art,.project-art,.credit-art,.score-work-image{border-radius:0;box-shadow:none;filter:sepia(.13) saturate(.75);border:1px solid rgba(55,49,37,.35)}
+.featured-art{background:rgba(111,101,78,.07)}
+.project{border-bottom:3px double var(--ink);padding-top:30px}
+.project:nth-child(even){border-left:1px solid var(--ink)}
+.project-body h3,.credit-card h3,.score-work h3{letter-spacing:-.025em}
+.project-body p,.featured-copy p{font-family:Georgia,serif;font-size:16px;line-height:1.7}
+.credit-card{border-top:3px double var(--ink)}
+.links a,.contact-links a{border:0;border-bottom:1px solid var(--ink);padding:9px 4px 6px;background:transparent}
+.links a:hover,.contact-links a:hover{background:transparent;color:var(--red);border-color:var(--red)}
+.showcase-toolbar{border-top:3px double var(--ink);border-bottom:3px double var(--ink)}
+.showcase-toolbar button{font-family:var(--serif);font-style:italic;font-size:17px}
+.showcase-toolbar button[aria-pressed=true],.showcase-toolbar button:hover{background:transparent;color:var(--red);text-decoration:underline;text-underline-offset:5px}
+.site-footer{background:transparent;color:var(--ink);border-top:3px double var(--ink)}
+/* An engraved five-line staff, with meter, clef, barline and notation on every leaf. */
+.engraved-system{height:120px;position:relative;margin:8px 0 37px;background:repeating-linear-gradient(to bottom,transparent 0 16px,var(--ink) 16px 17px,transparent 17px 27px);background-size:100% 109px;background-position:0 4px;background-repeat:no-repeat;overflow:hidden}
+.engraved-system:before{content:'';position:absolute;top:20px;left:0;right:0;border-top:1px solid var(--ink)}
+.system-clef{position:absolute;left:13px;top:0;font:91px/1 Georgia,serif}
+.system-meter{position:absolute;left:93px;top:24px;font:bold 22px/.9 Georgia,serif;text-align:center}
+.system-note{position:absolute;top:14px;font:62px Georgia,serif}.system-note.n1{left:28%}.system-note.n2{left:47%;top:4px}.system-note.n3{left:72%;top:25px}
+.system-rest{position:absolute;left:61%;top:19px;font:49px Georgia,serif}.system-bar{position:absolute;left:84%;top:20px;height:70px;border-left:2px solid var(--ink)}
+.system-expression{position:absolute;bottom:0;left:28%;font:italic 15px Georgia,serif}
+@media(max-width:760px){.movement-banner,.movement-banner.movement-b{min-height:330px;padding:50px 24px}.movement-banner h2{font-size:clamp(65px,12vw,115px)}.movement-ornament{font-size:18px;letter-spacing:.15em}.engraved-system{height:105px}.system-note.n1{left:37%}.system-note.n2{left:55%}.system-note.n3{left:77%}.system-rest{display:none}.system-expression{left:34%;font-size:12px}.section.wrap,.contact.section.wrap{padding-top:28px}}
+
+/* 14.2: the score is a real project index; no decorative random notation. */
+:root{--paper:#e7e2d4;--ink:#262620;--red:#8d4439}
+body{background-color:var(--paper);background-image:url('assets/engraved-paper.png');background-size:700px}
+.masthead{background:rgba(231,226,212,.93);backdrop-filter:blur(5px);position:sticky;top:0}
+.opening{min-height:auto;padding-bottom:65px}.hero-title{margin-top:44px}.hero-pre{top:4px}.hero-title h1{font-size:clamp(100px,19vw,290px);margin-bottom:38px}
+.score-shell{border:0;padding:0;margin:0;}.score-index-head,.score-index-foot{display:flex;justify-content:space-between;font:11px var(--mono);letter-spacing:.08em;border-top:2px solid var(--ink);padding:10px 0}.score-index-foot{border-top:0;border-bottom:2px solid var(--ink);margin-top:0}.notation-score{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.score-measure{display:flex;flex-direction:column;min-width:0;text-decoration:none;border-right:1px solid var(--ink);padding:10px 9px 16px;transition:background .2s}.score-measure:last-child{border-right:0}.score-measure:hover,.score-measure:focus-visible{background:rgba(141,68,57,.12)}.measure-number{font:11px var(--mono);color:var(--red)}.measure-staff{height:105px;position:relative;margin-top:12px;background:repeating-linear-gradient(to bottom,transparent 0 13px,var(--ink) 13px 14px,transparent 14px 21px);background-size:100% 84px;background-repeat:no-repeat;background-position:0 8px}.measure-note{position:absolute;left:45%;top:40px;width:23px;height:16px;border-radius:50%;background:var(--ink);transform:rotate(-23deg)}.measure-note:after{content:'';position:absolute;width:2px;height:58px;right:0;bottom:8px;background:var(--ink);transform:rotate(23deg);transform-origin:bottom}.pitch-1{top:30px}.pitch-2{top:51px}.pitch-3{top:19px}.pitch-4{top:62px}.score-measure:hover .measure-note,.score-measure:hover .measure-note:after{background:var(--red)}.measure-name{font:clamp(12px,1.3vw,18px)/1.15 Georgia,serif;min-height:44px}
+.movement-banner,.movement-banner.movement-b{background:transparent;color:var(--ink);min-height:180px;border:0;border-top:5px double var(--ink);padding:40px clamp(20px,6vw,100px);display:block}.movement-banner h2{font:normal clamp(65px,10vw,145px)/.95 var(--serif);letter-spacing:-.06em;margin:0}.movement-b{border-top:5px double var(--ink)}
+.section.wrap,.contact.section.wrap{padding-top:45px;padding-bottom:90px}.section-heading{margin-bottom:30px;display:flex;align-items:flex-end;gap:30px}.section-heading:before{content:attr(data-notation);font:italic 75px Georgia,serif;color:var(--red);padding-bottom:10px}.section-heading h2{font-size:clamp(45px,6vw,90px);margin:0 0 20px}.project-grid{gap:0}.project{scroll-margin-top:90px}.project-art,.featured-art{border:0;background:transparent;filter:none}.featured-art{border:1px solid var(--ink)}.project-body h3,.featured-copy h3{font-family:var(--serif)}.project-body p,.featured-copy p{font-family:Georgia,serif}.tags span{border:0;color:var(--faded)}.links a{border:0;border-bottom:1px solid var(--ink);padding:7px 0;margin-right:12px}.credits-grid{gap:32px 22px}.credit-art{border:1px solid var(--ink)}.credit-art img{display:block;object-fit:cover}.credit-card h3{font-size:clamp(25px,2.8vw,39px)}.contact h2{font-size:clamp(75px,11vw,160px)}.score-work-image img{display:block}
+section[id],article[id]{scroll-margin-top:80px}
+@media(max-width:850px){.notation-score{grid-template-columns:repeat(4,minmax(0,1fr))}.score-measure:nth-child(4){border-right:0}.score-measure:nth-child(n+5){border-top:1px solid var(--ink)}.measure-name{font-size:15px}}
+@media(max-width:500px){.notation-score{grid-template-columns:repeat(2,minmax(0,1fr))}.score-measure:nth-child(2n){border-right:0}.score-measure:nth-child(n+3){border-top:1px solid var(--ink)}.hero-title h1{font-size:clamp(100px,25vw,160px)}.movement-banner,.movement-banner.movement-b{min-height:120px;padding:30px 20px}.movement-banner h2{font-size:65px}.section-heading:before{font-size:50px}}
+
+/* 14.3 — A genuine two-movement table of contents; no ornamental, meaningless notes. */
+.movement-table{border-top:3px double var(--ink);border-bottom:3px double var(--ink);margin:24px 0 36px}
+.movement-table-heading{display:flex;justify-content:space-between;padding:12px 0;font:11px var(--mono);letter-spacing:.07em}
+.movement-entry{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,.62fr);border-top:1px solid var(--ink);align-items:stretch}
+.movement-main{display:grid;grid-template-columns:65px minmax(0,1fr);column-gap:10px;align-items:baseline;text-decoration:none;padding:22px 16px 24px 0}
+.movement-roman{font:clamp(23px,3vw,40px) var(--serif)}
+.movement-name{font:italic clamp(60px,9vw,130px)/.95 var(--serif);letter-spacing:-.055em}
+.movement-purpose{grid-column:2;font:12px var(--mono);margin-top:10px}
+.movement-pieces{border-left:1px solid var(--ink);display:flex;flex-direction:column;justify-content:center;padding:12px 0 12px 26px;gap:0}
+.movement-pieces a{padding:13px 0;text-decoration:none;border-bottom:1px solid var(--rule);font:12px var(--mono)}
+.movement-pieces a:last-child{border-bottom:0}
+.movement-table a:hover{color:var(--red)}
+.movement-caption{display:block;font:11px var(--mono);letter-spacing:.1em;margin-bottom:20px}
+.movement-banner,.movement-banner.movement-b{padding-top:34px;padding-bottom:40px}
+@media(max-width:650px){.movement-entry{grid-template-columns:1fr}.movement-main{grid-template-columns:42px 1fr;padding-bottom:12px}.movement-name{font-size:clamp(60px,15vw,100px)}.movement-pieces{border-left:0;padding:0 0 12px 52px}.movement-pieces a{padding:10px 0}.movement-table-heading{font-size:9px}}
+
+/* 14.4 — Composer portrait and short biography, integrated into the score's title page. */
+.composer-profile{display:grid;grid-template-columns:minmax(190px,.75fr) minmax(0,1.6fr);gap:clamp(24px,5vw,84px);align-items:center;border-top:1px solid var(--ink);padding:32px 0 38px;margin:0 0 14px}
+.composer-portrait{aspect-ratio:4/3;max-height:310px;min-height:190px;border:1px solid var(--ink);display:grid;place-items:center;position:relative;background:rgba(70,67,55,.045)}
+.composer-portrait:before,.composer-portrait:after{content:'';position:absolute;width:26px;height:26px;border-color:var(--ink);border-style:solid;opacity:.5}
+.composer-portrait:before{top:9px;left:9px;border-width:1px 0 0 1px}.composer-portrait:after{right:9px;bottom:9px;border-width:0 1px 1px 0}
+.portrait-placeholder{text-align:center;font:14px/1.7 var(--mono);letter-spacing:.15em;color:var(--faded)}.portrait-placeholder small{font-size:9px;letter-spacing:.08em}
+.bio-kicker,.bio-colophon{font:10px/1.5 var(--mono);letter-spacing:.09em}.bio-colophon{display:block;margin-top:26px;color:var(--faded)}
+.composer-bio h2{font:normal clamp(55px,7vw,112px)/.95 var(--serif);letter-spacing:-.055em;margin:12px 0 16px}
+.composer-bio p{font:clamp(20px,2.5vw,34px)/1.22 var(--serif);max-width:720px;margin:0}
+@media(max-width:650px){.composer-profile{grid-template-columns:1fr;gap:20px;padding:22px 0 30px}.composer-portrait{max-height:none;min-height:210px;aspect-ratio:5/3}.composer-bio h2{font-size:65px}.composer-bio p{font-size:23px}}
+
+
+/* 14.5 — Concert-score edition. One coherent engraving system, with each staff row a real project link. */
+:root{--paper:#e8e2d4;--ink:#24231e;--red:#7e3b31;--rule:#b6afa0}
+body{background-color:var(--paper);background-image:url('assets/score-grain.svg');background-size:240px;color:var(--ink)}
+.masthead{border-bottom:1px solid var(--ink);background:rgba(232,226,212,.96)}
+.opening{max-width:1180px;padding-top:52px}
+.hero-title{border-top:0;display:block;text-align:center;margin:18px 0 24px}
+.hero-pre{position:static;display:block;font:12px var(--mono);letter-spacing:.19em}
+.hero-title h1{font-size:clamp(105px,17vw,245px);margin:8px 0 0;line-height:.92;letter-spacing:-.07em}
+.composer-profile{border-top:3px double var(--ink);border-bottom:1px solid var(--ink);grid-template-columns:minmax(190px,.65fr) minmax(0,1.5fr);padding:24px 0}
+.composer-portrait{aspect-ratio:4/3;max-height:240px}
+.composer-bio h2{font-size:clamp(44px,6vw,76px)}
+.composer-bio p{font-size:clamp(18px,2.1vw,27px)}
+.movement-table{margin-top:34px;border-top:3px double var(--ink);border-bottom:3px double var(--ink)}
+.movement-name{font-size:clamp(55px,7vw,100px)}
+.movement-banner.concert-movement{min-height:0;padding:68px clamp(20px,7vw,100px) 20px;border-top:3px double var(--ink);border-bottom:0;background:transparent}
+.movement-banner.concert-movement h2{font-size:clamp(70px,10vw,145px);letter-spacing:-.065em;margin:0}
+.concert-system{max-width:1320px;margin:0 auto 45px;padding:0 clamp(20px,6vw,100px) 26px;border-bottom:3px double var(--ink)}
+.system-heading{font:italic 24px Georgia,serif;margin:12px 0 16px}
+.score-part{position:relative;display:grid;grid-template-columns:72px minmax(0,1fr) 180px 30px;align-items:center;min-height:88px;gap:18px;text-decoration:none;border-right:1px solid var(--ink);border-left:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:12px 18px;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 16px,rgba(36,35,30,.13) 16px,rgba(36,35,30,.13) 17px);background-size:100% 85px}
+.score-part:first-of-type{border-top:1px solid var(--ink)}
+.score-part:before{content:'';position:absolute;left:-7px;top:0;bottom:0;width:5px;border-left:1px solid var(--ink);border-right:1px solid var(--ink)}
+.score-part:hover,.score-part:focus-visible{background-color:rgba(126,59,49,.09);color:var(--red)}
+.part-number{font:italic 30px Georgia,serif}
+.part-name{font:clamp(25px,3.2vw,44px)/1.1 var(--serif)}
+.part-category{font:10px/1.4 var(--mono);letter-spacing:.06em}
+.part-arrow{font:23px Georgia,serif}
+.section-heading:before{display:none!important}
+.section-heading{border-bottom:3px double var(--ink)}
+.section-heading h2{font-size:clamp(45px,6vw,84px)}
+.section.wrap,.contact.section.wrap{padding-top:50px}
+.project{border-color:var(--rule)}
+.project-art{background-color:rgba(36,35,30,.035)}
+.links a{border:0;border-bottom:1px solid var(--ink)}
+.credit-art img,.showcase-card img,.score-work-image img{object-fit:cover}
+@media(max-width:680px){.opening{padding-top:24px}.hero-title h1{font-size:clamp(95px,22vw,150px)}.score-part{grid-template-columns:35px minmax(0,1fr) 20px;gap:10px;padding:10px;min-height:78px}.part-category{display:none}.part-number{font-size:22px}.part-name{font-size:clamp(23px,6vw,34px)}.movement-banner.concert-movement{padding:35px 20px 14px}.composer-profile{grid-template-columns:1fr}.composer-portrait{max-height:220px}.concert-system{padding:0 20px 20px}}
+
+/* 14.6 — composer portrait + full biography, then one complete score contents */
+.opening{max-width:1500px;padding-bottom:75px}.composer-profile{display:grid;grid-template-columns:minmax(290px,.92fr) minmax(0,1.08fr);gap:clamp(32px,5vw,95px);align-items:center;padding:40px 0 54px;border-top:3px double var(--ink);border-bottom:0}.portrait-stage{min-width:0}.composer-portrait{aspect-ratio:4/5;max-height:none;width:100%;border:1px solid var(--ink);background:rgba(38,38,32,.07);overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center}.composer-portrait img{display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0;z-index:2;filter:grayscale(100%) contrast(1.08)}.composer-portrait .portrait-placeholder{font:12px var(--mono);letter-spacing:.12em;text-align:center}.composer-portrait:not(.photo-missing) .portrait-placeholder{display:none}.portrait-credit{font:10px var(--mono);letter-spacing:.1em;margin:9px 0 0}.composer-bio{align-self:center}.composer-bio .bio-kicker{font:11px var(--mono);letter-spacing:.12em}.composer-bio h2{font:normal clamp(70px,9vw,145px)/.85 var(--serif);margin:16px 0 28px}.composer-bio .bio-statement{font:italic clamp(25px,3vw,43px)/1.16 var(--serif);max-width:650px;margin:0 0 30px}.composer-bio .bio-full{max-width:590px;border-top:1px solid var(--ink);padding-top:17px}.composer-bio .bio-full p{font:clamp(15px,1.4vw,18px)/1.65 Georgia,serif;margin:0 0 15px}.score-contents{border-top:4px double var(--ink);border-bottom:4px double var(--ink);margin-top:35px}.contents-heading{display:flex;justify-content:space-between;padding:15px 0;font:11px var(--mono);letter-spacing:.1em}.contents-movement{border-top:1px solid var(--ink);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(25px,4vw,65px);padding:26px 0 34px}.contents-main{display:flex;gap:12px;align-items:baseline;text-decoration:none;align-self:start}.contents-main strong{font:normal clamp(46px,6vw,90px)/.95 var(--serif);letter-spacing:-.045em}.contents-number{font:italic 27px Georgia,serif}.contents-arrow{font:24px Georgia,serif;margin-left:auto}.contents-tracks{display:grid;grid-template-columns:1fr;gap:0}.contents-tracks a{display:flex;align-items:baseline;gap:16px;border-bottom:1px solid rgba(38,38,32,.35);padding:10px 2px;text-decoration:none;font:clamp(17px,2vw,26px)/1.2 var(--serif)}.contents-tracks a:first-child{border-top:1px solid rgba(38,38,32,.35)}.contents-tracks a span{font:11px var(--mono);color:var(--red);min-width:23px}.contents-tracks a small{margin-left:auto;font:9px var(--mono);letter-spacing:.04em;color:var(--faded);text-align:right}.contents-main:hover,.contents-tracks a:hover{color:var(--red)}#research,#credits{scroll-margin-top:80px}@media(max-width:780px){.composer-profile{grid-template-columns:1fr;gap:28px}.composer-portrait{max-width:550px}.composer-bio h2{font-size:80px}.contents-movement{grid-template-columns:1fr;gap:16px}.contents-main strong{font-size:65px}.contents-tracks a small{display:none}}
+
+/* 14.7 — A quieter, more compact concert-score layout */
+.masthead{height:54px;padding-inline:clamp(18px,4vw,62px)}
+.opening{max-width:1120px;min-height:0;padding:28px clamp(18px,4vw,55px) 52px}
+.hero-title{margin-top:15px}.hero-title h1{font-size:clamp(78px,12vw,164px);margin:4px 0 0;line-height:.96}.hero-pre{font-size:10px}.hero-intro{font-size:clamp(16px,1.8vw,23px);margin-bottom:20px}
+.composer-profile{grid-template-columns:minmax(190px,.7fr) minmax(0,1.3fr);gap:clamp(24px,4vw,55px);padding:25px 0 30px}
+.composer-portrait{max-width:335px;aspect-ratio:4/5}.composer-bio .bio-kicker{font-size:10px}.composer-bio h2{font-size:clamp(48px,6vw,83px);margin:10px 0 16px}.composer-bio .bio-statement{font-size:clamp(19px,2.1vw,28px);margin-bottom:19px}.composer-bio .bio-full{padding-top:12px}.composer-bio .bio-full p{font-size:14px;line-height:1.55;margin-bottom:10px}
+.score-contents{margin-top:22px}.contents-heading{padding:11px 0;font-size:10px}.contents-movement{padding:18px 0 22px;gap:25px}.contents-main strong{font-size:clamp(38px,4.6vw,63px)}.contents-number{font-size:21px}.contents-arrow{font-size:19px}.contents-tracks a{font-size:clamp(15px,1.5vw,19px);padding:7px 2px;gap:10px}.contents-tracks a span{font-size:10px}
+.movement-banner.concert-movement{padding:37px clamp(18px,5vw,65px) 12px}.movement-banner.concert-movement h2{font-size:clamp(48px,7vw,92px)}
+.concert-system{max-width:1120px;margin-bottom:24px;padding:0 clamp(18px,4vw,55px) 16px}.score-part{min-height:68px;padding:8px 13px;gap:12px}
+.section.wrap,.contact.section.wrap{max-width:1120px;padding:35px clamp(18px,4vw,55px) 55px}.section-heading h2{font-size:clamp(38px,4.8vw,64px);margin-bottom:14px}.section-heading{margin-bottom:20px}.section-heading:before{font-size:46px}.featured{gap:28px}.featured-copy h3{font-size:clamp(28px,3vw,44px)}.featured-copy p,.project-body p{font-size:14px;line-height:1.55}.project{padding-top:18px;padding-bottom:24px}.project-art{height:195px}.project-body h3{font-size:clamp(29px,3.6vw,49px);margin:10px 0}.credits-grid{gap:22px 18px}.credit-card h3{font-size:clamp(22px,2.4vw,31px)}.showcase-card img{height:215px}.showcase-card h3{font-size:28px}.contact h2{font-size:clamp(52px,7vw,96px)}
+@media(max-width:780px){.opening{padding-top:22px}.composer-profile{grid-template-columns:minmax(0,1fr);gap:20px}.composer-portrait{max-width:290px}.composer-bio h2{font-size:55px}.contents-movement{grid-template-columns:1fr;gap:12px}.contents-main strong{font-size:50px}}
+@media(max-width:500px){.hero-title h1{font-size:clamp(72px,18vw,112px)}.composer-portrait{max-width:240px}.composer-bio .bio-statement{font-size:21px}.movement-banner.concert-movement h2{font-size:clamp(44px,11vw,65px)}.section-heading h2{font-size:42px}.project-art{height:175px}.score-part{min-height:62px}.contents-main strong{font-size:45px}}
+
+
+/* 14.8 — editorial proportions inspired by the clarity of Jason Zhang's portfolio.
+   Keep the concert-score identity, with a consistent readable measure on every device. */
+:root{--site-width:1100px;--site-gutter:clamp(18px,4vw,36px)}
+html,body{width:100%;overflow-x:clip}
+.masthead{padding-inline:var(--site-gutter);height:56px}
+.opening,.section.wrap,.contact.section.wrap{box-sizing:border-box;width:100%;max-width:var(--site-width);margin-inline:auto;padding-left:var(--site-gutter);padding-right:var(--site-gutter)}
+.opening{padding-top:30px;padding-bottom:44px}
+.hero-title{margin:12px 0 20px}
+.hero-title h1{font-size:clamp(66px,10vw,116px);line-height:1;letter-spacing:-.065em}
+.composer-profile{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(22px,4vw,42px);padding:22px 0 28px;align-items:start}
+.composer-portrait{width:100%;max-width:275px;aspect-ratio:4/5}
+.composer-bio h2{font-size:clamp(43px,5.5vw,62px);margin:6px 0 12px}
+.composer-bio .bio-statement{font-size:clamp(19px,2.25vw,25px);line-height:1.24;margin-bottom:15px}
+.composer-bio .bio-full p{font-size:14px;line-height:1.65}
+.score-contents{margin-top:12px}
+.contents-movement{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:25px;padding:17px 0 20px}
+.contents-main strong{font-size:clamp(32px,4vw,47px);line-height:1.04}
+.contents-number{font-size:19px}.contents-tracks a{font-size:17px;line-height:1.35;padding:9px 2px}
+.section.wrap,.contact.section.wrap{padding-top:38px;padding-bottom:54px}
+.section-heading h2{font-size:clamp(36px,4.5vw,54px);line-height:1.04;margin-bottom:12px}
+.featured{gap:26px}.featured-copy h3{font-size:clamp(29px,3.3vw,38px)}
+.project-grid{gap:0}.project{padding-right:18px}.project:nth-child(even){padding-left:18px}
+.project-body h3{font-size:clamp(27px,3vw,37px)}
+.project-art{height:180px}.credit-card h3{font-size:clamp(21px,2.5vw,28px)}
+.showcase-stage,.video-track{overscroll-behavior-inline:contain;-webkit-overflow-scrolling:touch}
+.showcase-card,.score-work{max-width:100%}.score-work{flex-basis:min(350px,78vw)}
+.showcase-all-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.score-work-image{aspect-ratio:1.45}.score-work h3{font-size:clamp(23px,2.6vw,32px)}
+.contact h2{font-size:clamp(50px,7vw,80px)}
+img,svg,video,iframe{max-width:100%}
+section[id],article[id],nav[id]{scroll-margin-top:72px}
+@media(max-width:780px){
+ .composer-profile{grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:24px}
+ .composer-portrait{max-width:210px}
+ .composer-bio h2{font-size:47px}
+ .contents-movement{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:18px}
+ .contents-main strong{font-size:35px}
+ .contents-tracks a small{display:none}
+ .featured{grid-template-columns:1fr;gap:20px}
+ .project-grid{grid-template-columns:1fr 1fr}
+ .credits-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .showcase-all-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:620px){
+ :root{--site-gutter:20px}
+ .masthead{height:52px}.wordmark{font-size:12px}.wordmark span{font-size:9px}
+ .opening{padding-top:22px;padding-bottom:36px}
+ .hero-title h1{font-size:clamp(61px,14vw,86px)}
+ .composer-profile{grid-template-columns:1fr;gap:18px;padding:19px 0 23px}
+ .composer-portrait{max-width:235px;aspect-ratio:4/5}
+ .composer-bio h2{font-size:47px;margin:5px 0 10px}
+ .composer-bio .bio-statement{font-size:21px}
+ .composer-bio .bio-full p{font-size:14px;line-height:1.62}
+ .contents-movement{grid-template-columns:1fr;gap:11px;padding:16px 0 19px}
+ .contents-main strong{font-size:36px}.contents-main{gap:10px}
+ .contents-tracks a{font-size:17px;min-height:42px;align-items:center}
+ .section.wrap,.contact.section.wrap{padding-top:30px;padding-bottom:42px}
+ .section-heading h2{font-size:clamp(34px,8.5vw,46px)}
+ .project-grid,.credits-grid,.showcase-all-grid{grid-template-columns:1fr}
+ .project,.project:nth-child(even){padding-left:0;padding-right:0;border-left:0}
+ .project-art{height:auto;aspect-ratio:1.65}
+ .credit-art{max-width:390px}
+ .showcase-toolbar{align-items:flex-start}.showcase-controls{gap:2px}
+ .showcase-toolbar button{font-size:13px;min-height:42px;padding:10px 8px}
+ .score-work{flex-basis:min(320px,85vw)}
+ .video-card{min-width:0;flex:0 0 82%}
+ .contact-links{flex-wrap:wrap}
+ .site-footer{padding-inline:20px}
+}
+@media(max-width:380px){
+ :root{--site-gutter:16px}
+ .hero-title h1{font-size:clamp(56px,14vw,68px)}
+ .contents-main strong{font-size:32px}
+ .mast-contact{font-size:10px}
+ .contents-tracks a{font-size:16px}
+}
+
+/* 14.9 — fluid, not enlarged: mobile inherits desktop's compact type scale.
+   Only the available width and necessary column layout change. */
+@media(max-width:780px){
+ .hero-title h1{font-size:clamp(48px,10vw,78px)}
+ .composer-bio h2{font-size:clamp(35px,5.5vw,47px)}
+ .composer-bio .bio-statement{font-size:clamp(17px,2.25vw,21px)}
+ .contents-main strong{font-size:clamp(29px,4vw,35px)}
+ .section-heading h2{font-size:clamp(30px,4.5vw,40px)}
+ .movement-banner.concert-movement h2{font-size:clamp(38px,7vw,64px)}
+ .project-body h3{font-size:clamp(25px,3vw,33px)}
+}
+@media(max-width:620px){
+ .hero-title h1{font-size:clamp(42px,10vw,61px)}
+ .composer-bio h2{font-size:clamp(34px,5.5vw,43px)}
+ .composer-bio .bio-statement{font-size:18px}
+ .contents-main strong{font-size:clamp(28px,4vw,34px)}
+ .contents-tracks a{font-size:16px}
+ .section-heading h2{font-size:clamp(29px,4.5vw,36px)}
+ .movement-banner.concert-movement h2{font-size:clamp(35px,7vw,49px)}
+ .score-part .part-name{font-size:clamp(19px,4vw,25px)}
+ .project-body h3{font-size:clamp(25px,4vw,30px)}
+ .credit-card h3{font-size:clamp(20px,3.5vw,25px)}
+ .showcase-card h3{font-size:24px}
+ .contact h2{font-size:clamp(40px,7vw,60px)}
+}
+@media(max-width:380px){
+ .hero-title h1{font-size:clamp(38px,10vw,46px)}
+ .contents-main strong{font-size:29px}
+}
+
+/* 15.1 — stronger archival paper grain, inspired by printed editorial portfolios.
+   Texture is a real local raster asset, not an overlay that blocks interaction. */
+:root{--paper:#e8e1d0}
+html{background-color:#d9d0bd}
+body{
+  background-color:var(--paper);
+  background-image:
+    linear-gradient(90deg,rgba(80,56,29,.055),transparent 9%,transparent 91%,rgba(80,56,29,.055)),
+    url('assets/concert-paper.png');
+  background-repeat:no-repeat,repeat;
+  background-size:100% 100%,1024px 1024px;
+  background-attachment:scroll,scroll;
+}
+/* Keep the header visually continuous with the printed page. */
+.masthead{background:rgba(232,225,208,.92)}
+@media(max-width:620px){
+  body{background-size:100% 100%,768px 768px}
+}
+
+/* 15.2 — authentic uncoated paper: visible fine cellulose fibers and subtle pulp
+   formation; no faux stains, heavy grain, edge shading, or distressed overlays. */
+:root{--paper:#efeadf}
+html{background-color:#efeadf}
+body{background-color:var(--paper);background-image:url('assets/paper-fibers.png');background-repeat:repeat;background-size:1024px 1024px;background-attachment:scroll}
+.masthead{background:rgba(239,234,223,.94)}
+@media(max-width:620px){body{background-size:1024px 1024px}}
+
+/* 15.3 — one continuous paper material, including the sticky top navigation.
+   No flat opaque beige header layer or blur that obscures cellulose fibers. */
+.masthead {
+  background-color: var(--paper);
+  background-image: url('assets/paper-fibers.png');
+  background-repeat: repeat;
+  background-size: 1024px 1024px;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+/* Match the same paper texture in any native controls that were filled solid. */
+#play-score { background-color: transparent; }
+
+/* Four-movement contents and research conference credit */
+.score-contents .contents-movement{padding-block:clamp(12px,2vw,22px)}
+.score-contents .contents-tracks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 22px}
+.score-contents .contents-tracks a{min-width:0;overflow-wrap:anywhere}
+.conference-credit{font-size:clamp(10px,1vw,12px);letter-spacing:.07em;text-transform:uppercase;opacity:.7;margin:4px 0 20px}
+#research,#projects,#credits,#selected-projects,article[id]{scroll-margin-top:90px}
+@media(max-width:640px){.score-contents .contents-tracks{grid-template-columns:1fr;gap:2px}.score-contents .contents-movement{padding-block:12px}}
+
+/* 15.5 — published-score table of contents: two expandable parts, four movements. */
+.score-contents{max-width:1100px;margin:24px auto 0;border-top:3px double var(--ink);border-bottom:3px double var(--ink)}
+.score-contents .contents-heading{padding:12px 0 16px;font:10px var(--mono);letter-spacing:.11em}
+.contents-part{border-top:1px solid var(--ink)}
+.contents-part-title{list-style:none;cursor:pointer;display:grid;grid-template-columns:115px minmax(0,1fr) 25px;align-items:baseline;gap:16px;padding:19px 3px 18px;user-select:none}
+.contents-part-title::-webkit-details-marker{display:none}
+.contents-part-title .contents-part-index{font:10px var(--mono);letter-spacing:.08em;color:var(--red)}
+.contents-part-title strong{font:normal clamp(28px,3.6vw,43px)/1.1 var(--serif)}
+.contents-toggle{font:24px/1 var(--serif);text-align:right;transition:transform .18s}
+.contents-part[open] .contents-toggle{transform:rotate(45deg)}
+.contents-part-title:hover strong,.contents-part-title:focus-visible strong{color:var(--red)}
+.contents-part-body{padding:2px 0 23px 131px}
+.contents-section{padding:16px 0 19px;border-top:1px solid rgba(38,38,32,.35)}
+.contents-section-link{display:grid;grid-template-columns:115px minmax(0,1fr) 20px;align-items:baseline;gap:10px;text-decoration:none}
+.contents-section-index{font:10px var(--mono);color:var(--faded);letter-spacing:.04em}
+.contents-section-link strong{font:normal clamp(22px,2.5vw,30px)/1.1 var(--serif)}
+.contents-section-link:hover{color:var(--red)}
+.contents-project-list{list-style:none;margin:12px 0 0 125px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px}
+.contents-project-list li{min-width:0;border-bottom:1px dotted rgba(38,38,32,.3)}
+.contents-project-list a{display:flex;align-items:baseline;gap:13px;text-decoration:none;padding:8px 0;font:15px/1.35 var(--serif);overflow-wrap:anywhere}
+.contents-project-list a:hover{color:var(--red)}
+.contents-project-number{font:10px var(--mono);color:var(--red);flex:none}
+/* Songs and music videos share one four-column release grid and equal-height square artwork. */
+#credits .credits-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 18px}
+#credits .credit-card{min-width:0;border-top:1px solid var(--ink);padding-top:10px}
+#credits .credit-art,#credits .release-video-card .video-thumb{display:block;position:relative;width:100%;aspect-ratio:1/1;overflow:hidden;border:1px solid var(--ink);background:rgba(38,38,32,.08)}
+#credits .release-video-card .video-thumb img{display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+#credits .release-video-card .video-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2}
+#credits .credit-card h3{font:normal clamp(19px,2vw,25px)/1.13 var(--serif);margin:11px 0 6px}
+#credits .credit-card .video-role{font:12px/1.6 var(--mono);margin:0}
+@media(max-width:800px){.contents-part-body{padding-left:60px}.contents-project-list{margin-left:0}.contents-section-link{grid-template-columns:100px minmax(0,1fr) 20px}#credits .credits-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.contents-part-title{grid-template-columns:65px minmax(0,1fr) 20px;gap:10px}.contents-part-body{padding-left:12px}.contents-section-link{grid-template-columns:88px minmax(0,1fr) 16px;gap:8px}.contents-project-list{grid-template-columns:1fr;margin-left:96px}.contents-project-list a{font-size:15px}#credits .credits-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}}
+@media(max-width:370px){.contents-project-list{margin-left:0}.contents-section-link{grid-template-columns:80px minmax(0,1fr) 16px}#credits .credit-card h3{font-size:17px}}
+
+/* 15.6 — restrained concert-score contents, aligned to the left, with centered title. */
+.score-contents .contents-heading{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;padding:17px 0 20px;border-bottom:1px solid var(--ink)}
+.score-contents .contents-heading strong{font:normal clamp(17px,2.2vw,23px)/1.1 var(--serif);letter-spacing:.015em;text-align:center}
+.score-contents .contents-heading span:last-child{text-align:right}
+.contents-part-title{grid-template-columns:90px minmax(0,1fr) 22px;gap:12px;padding:17px 2px}
+.contents-part-title strong{font-size:clamp(24px,3vw,34px);justify-self:start;text-align:left}
+.contents-part-body{padding:0 0 16px 102px}
+.contents-section{padding:0;border-top:1px solid rgba(38,38,32,.35)}
+.contents-movement-summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:115px minmax(0,1fr) 20px;gap:10px;align-items:baseline;padding:13px 2px;user-select:none}
+.contents-movement-summary::-webkit-details-marker{display:none}
+.contents-movement-summary strong{font:normal clamp(19px,2.1vw,25px)/1.2 var(--serif)}
+.contents-movement-summary span:last-child{font:20px/1 var(--serif);text-align:right;transition:transform .2s}
+.contents-movement-detail[open] .contents-movement-summary span:last-child{transform:rotate(45deg)}
+.contents-movement-summary:hover,.contents-movement-summary:focus-visible{color:var(--red)}
+.contents-movement-detail .contents-project-list{margin:0 0 15px 125px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.contents-movement-detail .contents-project-list a{font-size:14px;padding:7px 0}
+/* Song artwork remains a four-column grid. Videos return to a separate horizontal filmstrip. */
+#credits .credits-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.release-videos{margin-top:34px;min-width:0}
+.release-videos-heading{display:flex;align-items:baseline;justify-content:space-between;gap:14px;border-top:1px solid var(--ink);padding:13px 0}
+.release-videos-heading h3{font:normal 24px/1.2 var(--serif);margin:0}
+.release-videos-heading span{font:10px var(--mono);letter-spacing:.07em;white-space:nowrap}
+.release-video-track{display:flex;gap:18px;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x proximity;padding:0 0 16px;-webkit-overflow-scrolling:touch}
+.release-video-track .release-video-card{flex:0 0 clamp(210px,25%,265px);scroll-snap-align:start;min-width:0;border-top:0!important;padding-top:0!important}
+.release-video-track .video-thumb{display:block;position:relative;aspect-ratio:16/9;width:100%;overflow:hidden;border:1px solid var(--ink)}
+.release-video-track .video-thumb img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.release-video-track .video-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:2}
+.release-video-track .release-video-card h3{font:normal 19px/1.18 var(--serif);margin:10px 0 6px}
+.release-video-track .release-video-card p{font:11px/1.5 var(--mono);margin:0}
+@media(max-width:800px){.contents-part-body{padding-left:45px}.contents-movement-detail .contents-project-list{margin-left:0}#credits .credits-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.score-contents .contents-heading{grid-template-columns:1fr auto;gap:5px}.score-contents .contents-heading strong{grid-column:1/-1;grid-row:1;text-align:center}.score-contents .contents-heading span{grid-row:2}.score-contents .contents-heading span:last-child{grid-column:2}.contents-part-title{grid-template-columns:63px minmax(0,1fr) 18px;gap:8px}.contents-part-body{padding-left:8px}.contents-movement-summary{grid-template-columns:83px minmax(0,1fr) 16px;gap:6px}.contents-movement-detail .contents-project-list{grid-template-columns:1fr;margin-left:89px}#credits .credits-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.release-video-track .release-video-card{flex-basis:min(72vw,260px)}.release-videos-heading h3{font-size:20px}}
+
+/* 15.7 — editorial rule system: lines only mark actual structural boundaries.
+   Major section boundaries: one rule. Table of contents: hierarchy rules.
+   No decorative card-top or project-bottom rules. */
+.score-contents .contents-heading{display:flex;justify-content:center;align-items:center;padding:12px 0 18px;border-bottom:1px solid var(--ink)}
+.score-contents .contents-heading strong{font:normal clamp(17px,2.2vw,23px)/1.1 var(--serif);text-align:center}
+.composer-profile{border-top:0!important}
+.composer-bio .bio-full{border-top:0!important;padding-top:0!important}
+.hero-title{border-top:0!important}
+.section-heading{border-bottom:0!important;margin-bottom:24px!important}
+.section.wrap,.contact.section.wrap{border-bottom:0!important}
+.section.wrap + .section.wrap,.section.wrap + .contact.section.wrap{border-top:1px solid var(--ink)}
+.project,.project:nth-child(even){border-bottom:0!important;border-left:0!important}
+.project:nth-child(even){padding-left:26px}
+#credits .credit-card{border-top:0!important;padding-top:0!important}
+.contents-project-list li{border-bottom:0!important}
+.contents-section{border-top:0!important}
+.contents-section + .contents-section{border-top:1px solid rgba(38,38,32,.25)!important}
+.contents-part{border-top:0!important}
+.contents-part + .contents-part{border-top:1px solid var(--ink)!important}
+.release-videos-heading{border-top:0!important;padding:0 0 12px}
+/* Music videos: same image HEIGHT as square song artwork, full 16:9 video frame.
+   Width follows from height, so the thumbnail never gets square-cropped. */
+#credits{--release-gap:18px;--song-art-height:calc((100% - 3 * var(--release-gap)) / 4)}
+#credits .credits-grid{column-gap:var(--release-gap)}
+.release-video-track{gap:var(--release-gap);align-items:flex-start}
+.release-video-track .release-video-card{flex:0 0 auto!important;width:calc(var(--song-art-height) * 16 / 9)!important;max-width:none!important}
+.release-video-track .video-thumb{width:100%!important;aspect-ratio:16 / 9!important;height:auto!important;overflow:hidden}
+.release-video-track .video-thumb img{width:100%!important;height:100%!important;object-fit:contain!important}
+@media(max-width:800px){#credits{--song-art-height:calc((100% - 2 * var(--release-gap)) / 3)}}
+@media(max-width:600px){#credits{--release-gap:12px;--song-art-height:calc((100% - var(--release-gap)) / 2)}.release-video-track .release-video-card{width:calc(var(--song-art-height) * 16 / 9)!important}.project:nth-child(even){padding-left:0}}
+
+
+/* 15.8: meaningful boundaries around the five featured software/research works */
+#vision-to-music,.project-grid .project{border:1px solid rgba(50,47,40,.45)!important;padding:18px!important;background:rgba(255,255,255,.085);min-width:0;transition:border-color .25s ease,box-shadow .3s ease,background-color .3s ease,transform .3s ease}
+.project-grid{gap:16px!important}
+#vision-to-music{padding:22px!important}
+.project-grid .project:nth-child(even){border-left:1px solid rgba(50,47,40,.45)!important}
+.project-art{isolation:isolate}
+.project-demo-thumb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2;display:block;filter:saturate(.85) contrast(.96);transition:transform .4s ease,filter .3s ease}
+.project-art:has(.project-demo-thumb) .art-index{z-index:3}
+.project-art:has(.project-demo-thumb) .xy,.project-art:has(.project-demo-thumb) .knobs{visibility:hidden}
+/* Clicking any featured card produces a restrained, short printed-ink animation. */
+.interactive-score-card{position:relative;transform-origin:center;transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease,background-color .28s ease}
+
+
+@media(hover:hover){#vision-to-music:hover,.project-grid .project:hover{border-color:var(--ink)!important;box-shadow:0 5px 15px rgba(40,35,25,.075)}.project:hover .project-demo-thumb{transform:scale(1.025);filter:saturate(1)}}
+.interactive-score-card:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+/* Songs and MV use the same activation animation{box-shadow:0 0 0 2px var(--red)}
+@media(prefers-reduced-motion:reduce){.interactive-score-card,.project-demo-thumb{animation:none!important;transition:none!important}}
+@media(max-width:600px){#vision-to-music,.project-grid .project{padding:12px!important}.project-grid{gap:12px!important}}
+
+/* 15.9 — Restore the original code-drawn project illustrations, not video stills. */
+.project-demo-thumb{display:none!important}
+.project-art .xy,.project-art .knobs{visibility:visible!important}
+/* The artwork is alive: motion comes from each project's own visual language. */
+#vision-to-music .featured-art svg{transition:transform .65s cubic-bezier(.2,.7,.2,1),filter .65s ease;transform-origin:center}
+#vision-to-music:hover .featured-art svg,#vision-to-music:focus-visible .featured-art svg{transform:scale(1.065) rotate(-1deg);filter:drop-shadow(0 5px 10px rgba(30,60,90,.16))}
+.project-art.basalt .xy{transition:transform .65s cubic-bezier(.18,.8,.2,1)}
+.project-art.basalt .xy-dot{transition:transform .65s cubic-bezier(.18,.8,.2,1),box-shadow .5s ease}
+.project:has(.basalt):hover .xy,.project:has(.basalt):focus-visible .xy{transform:translate(9px,-7px)}
+.project:has(.basalt):hover .xy-dot{transform:translate(16px,-12px) scale(1.18);box-shadow:0 0 0 7px rgba(130,74,50,.12)}
+.project-art.cyber .knobs i{transition:transform .65s cubic-bezier(.18,.8,.2,1),filter .4s ease;transform-origin:center}
+.project:has(.cyber):hover .knobs i:nth-child(1){transform:rotate(55deg)}
+.project:has(.cyber):hover .knobs i:nth-child(2){transform:rotate(-65deg)}
+.project:has(.cyber):hover .knobs i:nth-child(3){transform:rotate(95deg)}
+.project-art.particle,.project-art.circuit{transition:filter .4s ease,transform .5s ease}
+.project:has(.particle):hover .particle{filter:contrast(1.2) saturate(1.1)}
+.project:has(.circuit):hover .circuit{filter:contrast(1.2) saturate(1.1)}
+/* Releases and videos: subtle lift and ink-outline on hover or activation. */
+#credits .credit-art,#credits .video-thumb{transition:transform .38s cubic-bezier(.2,.8,.2,1),box-shadow .38s ease;transform-origin:center}
+@media(hover:hover){#credits .credit-card:hover .credit-art,#credits .release-video-card:hover .video-thumb{transform:translateY(-4px);box-shadow:0 7px 17px rgba(37,33,24,.15)}}
+@media(prefers-reduced-motion:reduce){#vision-to-music .featured-art svg,.project-art .xy,.project-art .xy-dot,.project-art.cyber .knobs i,.project-art.particle,.project-art.circuit,#credits .credit-art,#credits .video-thumb{transition:none!important;transform:none!important}}
+
+/* 16.0 — Restored missing BASE styles for the original CSS-generated BASALT and Cyber Suite artwork. */
+.project-art.basalt,.project-art.cyber{display:flex;align-items:center;justify-content:center;min-height:190px;position:relative;overflow:hidden}
+.project-art.basalt{background:linear-gradient(145deg,#d8e1dc,#b9c9c5)}
+.project-art.basalt .xy{width:min(66%,260px);aspect-ratio:1.55;position:relative;border:1.5px solid #506e6a;background:linear-gradient(90deg,transparent calc(50% - .5px),#8ca5a0 50%,transparent calc(50% + .5px)),linear-gradient(transparent calc(50% - .5px),#8ca5a0 50%,transparent calc(50% + .5px)),repeating-linear-gradient(0deg,transparent 0 23%,rgba(80,110,106,.16) 23% 23.5%),repeating-linear-gradient(90deg,transparent 0 24%,rgba(80,110,106,.16) 24% 24.5%);box-shadow:6px 6px 0 rgba(66,91,86,.11)}
+.project-art.basalt .xy-dot{position:absolute;left:58%;top:35%;width:16px;height:16px;border-radius:50%;background:#a34f3e;border:3px solid #f2ede1;box-shadow:0 0 0 1px #a34f3e;transform:translate(-50%,-50%)}
+.project-art.basalt .xy-label{position:absolute;right:8px;bottom:6px;font:10px var(--mono);letter-spacing:.08em;color:#45645f}
+.project-art.cyber{background:linear-gradient(135deg,#d6d3c7,#b6b6ab)}
+.project-art.cyber .knobs{display:flex;align-items:center;justify-content:center;gap:clamp(14px,3vw,34px);width:100%;padding:22px}
+.project-art.cyber .knobs i{display:block;width:clamp(50px,6vw,79px);aspect-ratio:1;border-radius:50%;border:3px solid #4e5551;background:radial-gradient(circle at 45% 43%,#8e9690 0 28%,#59625c 29% 70%,#3d4741 71%);box-shadow:inset 0 0 0 6px #c2c7be,3px 4px 0 rgba(37,45,40,.13);position:relative}
+.project-art.cyber .knobs i:after{content:"";position:absolute;width:3px;height:24%;background:#f0e6d5;left:calc(50% - 1.5px);top:8%;border-radius:2px}
+@media(max-width:480px){.project-art.cyber .knobs{gap:14px}.project-art.cyber .knobs i{width:clamp(45px,17vw,67px)}}
+
+/* 16.1 — Original V12 code art, plus one shared editorial card system.
+   The BASALT/Cyber illustrations below are restored from the supplied Vinyl 12.0 CSS. */
+.project-art.basalt{background:linear-gradient(145deg,#e4e9e5,#d0dfd8)}
+.project-art .xy{position:absolute;width:180px;height:150px;border:1px solid #739d91;top:50%;left:50%;transform:translate(-50%,-50%);background:repeating-linear-gradient(0deg,transparent 0 29px,#739d9133 30px),repeating-linear-gradient(90deg,transparent 0 29px,#739d9133 30px)}
+.project-art .xy-dot{position:absolute;left:67%;top:30%;height:17px;width:17px;background:#427e6e;border-radius:50%;box-shadow:0 0 0 9px #427e6e22}
+.project-art .xy-label{position:absolute;bottom:7px;left:10px;font:10px monospace;color:#427e6e}
+.project-art.cyber{background:linear-gradient(135deg,#e9e6ef,#d8d2e6)}
+.project-art .knobs{display:flex;gap:30px;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)}
+.project-art .knobs i{width:65px;height:65px;border:8px solid #77728e;border-top-color:#b8a8e6;border-radius:50%;position:relative}
+.project-art .knobs i:after{content:"";position:absolute;left:50%;top:5px;width:2px;height:20px;background:#6b5a9c}
+
+/* Restore original drawing dimensions and placement, including its colors. */
+.project-art.basalt{background:linear-gradient(145deg,#e4e9e5,#d0dfd8)!important}
+.project-art.basalt .xy{position:absolute!important;top:50%!important;left:50%!important;width:180px!important;height:150px!important;aspect-ratio:auto!important;transform:translate(-50%,-50%)!important;border:1px solid #739d91!important;box-shadow:none!important;background:repeating-linear-gradient(0deg,transparent 0 29px,#739d9133 30px),repeating-linear-gradient(90deg,transparent 0 29px,#739d9133 30px)!important}
+.project-art.basalt .xy-dot{left:67%!important;top:30%!important;width:17px!important;height:17px!important;border:0!important;background:#427e6e!important;box-shadow:0 0 0 9px #427e6e22!important;transform:none!important}
+.project-art.basalt .xy-label{left:10px!important;right:auto!important;bottom:7px!important;font:10px monospace!important;color:#427e6e!important}
+.project-art.cyber{background:linear-gradient(135deg,#e9e6ef,#d8d2e6)!important}
+.project-art.cyber .knobs{position:absolute!important;top:50%!important;left:50%!important;transform:translate(-50%,-50%)!important;width:auto!important;padding:0!important;gap:30px!important}
+.project-art.cyber .knobs i{width:65px!important;height:65px!important;aspect-ratio:auto!important;border:8px solid #77728e!important;border-top-color:#b8a8e6!important;border-radius:50%!important;background:transparent!important;box-shadow:none!important}
+.project-art.cyber .knobs i:after{left:50%!important;top:5px!important;width:2px!important;height:20px!important;background:#6b5a9c!important;border-radius:0!important}
+/* Keep the original centered grid stationary; animate the marker instead. */
+.project:has(.basalt):hover .xy,.project:has(.basalt):focus-visible .xy{transform:translate(-50%,-50%)!important}
+.project:has(.basalt):hover .xy-dot{transform:translate(16px,-12px) scale(1.12)!important;box-shadow:0 0 0 9px #427e6e22!important}
+/* Shared inner artwork and outer card frames across Research + all four Creative Coding cards. */
+#vision-to-music,.project-grid .project{border:1px solid rgba(50,47,40,.48)!important;border-radius:0!important;padding:16px!important;background:rgba(255,255,255,.085)!important;overflow:hidden;box-shadow:none;}
+#vision-to-music .featured-art,.project-grid .project-art{width:100%;height:auto!important;aspect-ratio:1.65!important;min-height:0!important;border:1px solid rgba(50,47,40,.32)!important;border-radius:0!important;filter:none!important;overflow:hidden;}
+#vision-to-music .featured-art{aspect-ratio:1.65!important}
+#vision-to-music .featured-copy,.project-grid .project-body{padding:18px 2px 4px!important;min-width:0}
+#vision-to-music .featured-copy h3,.project-grid .project-title h3{margin-top:0!important}
+.project-grid .project:nth-child(even){padding-left:16px!important}
+/* Releases use the same outer wrapper + inset artwork logic as Selected Projects. */
+#credits .credit-card,#credits .release-video-card{border:1px solid rgba(50,47,40,.42)!important;padding:12px!important;background:rgba(255,255,255,.07)!important;box-sizing:border-box;border-radius:0!important;min-width:0}
+#credits .credit-art,#credits .release-video-card .video-thumb{border:1px solid rgba(50,47,40,.32)!important;border-radius:0!important;box-shadow:none}
+#credits .credit-card h3,#credits .release-video-card h3{margin-top:11px}
+@media(max-width:600px){#vision-to-music,.project-grid .project{padding:12px!important}.project-grid .project:nth-child(even){padding-left:12px!important}#credits .credit-card,#credits .release-video-card{padding:8px!important}.project-art.cyber .knobs{gap:12px!important}.project-art.cyber .knobs i{width:49px!important;height:49px!important}}
+
+/* 16.2 — matching interactive motion for the three remaining code illustrations.
+   The SVG art remains intact; motion is limited to its original shapes. */
+#vision-to-music .vision-eye-art svg{transform-origin:center;transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+#vision-to-music .vision-eye-art svg circle{transform-box:fill-box;transform-origin:center;transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+#vision-to-music:hover .vision-eye-art svg circle,#vision-to-music:focus-visible .vision-eye-art svg circle{transform:scale(1.12)}
+#vision-to-music:hover .vision-eye-art svg,#vision-to-music:focus-visible .vision-eye-art svg{transform:scale(1.035)}
+/* The grain cloud softly ripples, echoing the XY point and rotating knobs. */
+#project-particle-synth .grains svg{transition:transform .6s cubic-bezier(.2,.8,.2,1),filter .6s ease;transform-origin:center}
+#project-particle-synth .grains svg circle{transition:transform .55s ease;transform-box:fill-box;transform-origin:center}
+#project-particle-synth:hover .grains svg,#project-particle-synth:focus-visible .grains svg{transform:scale(1.045);filter:contrast(1.13)}
+#project-particle-synth:hover .grains svg circle:nth-of-type(3n),#project-particle-synth:focus-visible .grains svg circle:nth-of-type(3n){transform:translateY(-5px)}
+#project-particle-synth:hover .grains svg circle:nth-of-type(3n + 1),#project-particle-synth:focus-visible .grains svg circle:nth-of-type(3n + 1){transform:translateY(4px)}
+/* A small signal displacement, preserving the original waveform geometry. */
+#project-circuit-breaker .circuit svg{transition:transform .55s cubic-bezier(.2,.8,.2,1);transform-origin:center}
+#project-circuit-breaker .circuit svg path{transition:transform .55s cubic-bezier(.2,.8,.2,1),stroke-width .4s ease;transform-box:fill-box;transform-origin:center}
+#project-circuit-breaker:hover .circuit svg,#project-circuit-breaker:focus-visible .circuit svg{transform:scale(1.035)}
+#project-circuit-breaker:hover .circuit svg path,#project-circuit-breaker:focus-visible .circuit svg path{transform:translateY(-5px) scaleY(1.1)}
+@media(prefers-reduced-motion:reduce){#vision-to-music .vision-eye-art svg,#vision-to-music .vision-eye-art svg circle,#project-particle-synth .grains svg,#project-particle-synth .grains svg circle,#project-circuit-breaker .circuit svg,#project-circuit-breaker .circuit svg path{transition:none!important;transform:none!important}}
+
+/* 16.3 — Consistent pastel backgrounds and precisely centered artwork. */
+#vision-to-music .featured-art{background:linear-gradient(145deg,#e0e8ed,#cbdce5)!important;}
+#project-particle-synth .project-art{background:linear-gradient(145deg,#e7e0ec,#d8cce3)!important;}
+#project-circuit-breaker .project-art{background:linear-gradient(145deg,#e9dfd3,#dfc9b5)!important;}
+#project-particle-synth .project-art,#project-circuit-breaker .project-art{display:grid!important;place-items:center!important;position:relative!important;padding:0!important;}
+#project-particle-synth .project-illustration,#project-circuit-breaker .project-illustration{display:block!important;position:relative!important;inset:auto!important;margin:auto!important;width:90%!important;height:82%!important;max-width:90%!important;max-height:82%!important;object-fit:contain!important;align-self:center!important;justify-self:center!important;}
+/* Hover/focus only. No press, click, or activation animations. */
+.interactive-score-card{animation:none!important;}
+@media(prefers-reduced-motion:reduce){#project-particle-synth .project-illustration,#project-circuit-breaker .project-illustration{transition:none!important;}}
+
+/* 16.4 — personal portrait and unframed release artwork */
+.composer-portrait img{filter:none;object-fit:cover;object-position:50% 35%}
+/* Releases are album/video artwork, not boxed project panels. */
+#credits .credits-grid .credit-card,
+#credits .release-video-track .release-video-card{
+  border:0!important;
+  outline:0!important;
+  background:transparent!important;
+  padding:0!important;
+  box-shadow:none!important;
+}
+#credits .credit-art,
+#credits .release-video-card .video-thumb{
+  border:0!important;
+  outline:0!important;
+  box-shadow:none;
+}
+#credits .credit-card h3,#credits .release-video-card h3{margin-top:10px}
+
+/* Version 16.5 — functional section navigation */
+.masthead{display:flex;align-items:center;justify-content:space-between;gap:clamp(12px,2vw,26px);padding-inline:clamp(16px,3vw,42px);min-height:58px;height:auto;box-sizing:border-box}
+.masthead .wordmark,.masthead .mast-contact{flex:0 0 auto;white-space:nowrap}
+.mast-sections{display:flex;align-items:center;justify-content:center;gap:clamp(10px,1.6vw,26px);min-width:0;flex:1}
+.mast-sections a{font:10px/1.35 var(--mono);letter-spacing:.025em;text-transform:uppercase;text-decoration:none;white-space:nowrap;color:var(--ink);padding:10px 0;border-bottom:1px solid transparent;transition:border-color .18s ease,opacity .18s ease}
+.mast-sections a:hover,.mast-sections a:focus-visible{border-bottom-color:currentColor}
+#home,#research,#projects,#credits,#selected-projects,#contact{scroll-margin-top:100px}
+@media(max-width:900px){.masthead{flex-wrap:wrap;row-gap:0;padding-block:8px}.mast-sections{order:3;flex:0 0 100%;justify-content:flex-start;overflow-x:auto;scrollbar-width:thin;gap:18px}.mast-sections a{padding:8px 0}.masthead .wordmark{margin-right:auto}#home,#research,#projects,#credits,#selected-projects,#contact{scroll-margin-top:120px}}
