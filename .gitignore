@@ -1,0 +1,15 @@
+# macOS metadata
+.DS_Store
+.AppleDouble
+._*
+__MACOSX/
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
+
+# Local editor and temporary files
+.vscode/
+.idea/
+*.swp
+*.tmp
