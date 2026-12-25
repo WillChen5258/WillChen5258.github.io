@@ -881,3 +881,26 @@ main section[id],main article[id]{scroll-margin-top:var(--anchor-clearance,120px
  .score-contents .contents-movement-detail .contents-project-list{margin-left:0;grid-template-columns:minmax(0,1fr)}
  #showcase-lab .showcase-controls{max-width:100%;flex-wrap:wrap}
 }
+
+/* High-contrast play controls for release videos. */
+#credits .release-video-card .video-play,
+#credits .release-video-track .video-play {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  padding-left: 3px;
+  border: 1px solid rgba(255,255,255,.9);
+  border-radius: 50%;
+  background: rgba(24,25,22,.85);
+  color: #fff;
+  font: 22px/1 Arial, sans-serif;
+  box-shadow: 0 2px 12px rgba(0,0,0,.4);
+  pointer-events: none;
+  transition: background .18s ease, transform .18s ease;
+}
+#credits .video-thumb:hover .video-play,
+#credits .video-thumb:focus-visible .video-play {
+  background: var(--red);
+  transform: translate(-50%,-50%) scale(1.08);
+}
